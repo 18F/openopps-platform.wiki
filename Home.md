@@ -1,4 +1,4 @@
-Welcome to the midas wiki!
+Development Resources:
 
-[Backbone Best Practices (Specific to Midas)](https://github.com/Innovation-Toolkit/midas/wiki/Backbone-Best-Practices)
-[Modal Component Usage](#)
+- [Backbone Best Practices (Specific to Midas)](https://github.com/Innovation-Toolkit/midas/wiki/Backbone-Best-Practices)
+- [Modal Component Usage](#)
