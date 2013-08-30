@@ -13,10 +13,6 @@ The Modal Component class is already set up for you, though it comes with some p
 - Then pass in whatever else you need in the form view and you are ready
   to rock.
 
-This will spin up a modal DOM element (preferably only on add button
-click).  It will then instantiate the form view within itself and spin
-up any events needed within that.
-
 #### TODO
 - Add events one layer up (from form views) to the modal component
   itself.  This way we put less logic in the form view and more logic in
