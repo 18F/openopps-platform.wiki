@@ -1,6 +1,6 @@
 The Modal Component class is already set up for you, though it comes with some pre-reqs.
 
-Pre-Reqs:
+#### Pre-Reqs:
 - When initializing the component inside of a list view (most-likely)
   controller, make sure to set the el to the el of that controller,
   otherwise it won't render.  (standard).
