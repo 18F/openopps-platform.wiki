@@ -74,3 +74,39 @@ var ProjectModel = Backbone.Model.extend({
     }
 
 ```
+
+Here is an example Collection:
+```
+var ProjectsCollection = Backbone.Collection.extend({
+  
+    model: ProjectModel,
+
+    url: '/project/findAll',
+
+    parse: function (response) {
+      return response.projects;
+    },
+
+    initialize: function () {
+      var self = this;
+
+      this.listenTo(this, "project:save", function (data) {
+        // Create model instance with data being passed in from UI
+        var project = new ProjectModel({ title: data['title'], description: data['description'] })
+        
+        // Add the model instance to the collection
+        self.add(project);
+
+        // For each model within the collection, go through and persist to server
+        self.models.forEach(function (model) {
+          model.save();
+        });
+
+        // Trigger standardized success message to update DOM.
+        self.trigger("project:save:success");
+      });
+
+    }
+
+  });
+```
