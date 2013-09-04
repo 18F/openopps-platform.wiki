@@ -11,10 +11,8 @@ var ProjectModel = Backbone.Model.extend({
     },
 
     initialize: function () {
-      // Here we proxy update, get, save (POST/PUT/GET), etc into these two simple
-      // ideas.
       this.initializeProjectFetchListener();
-      this.initializeProjectSaveListener();
+      this.initializeProjectUpdateListener();
     },
    
     // Standard URLRoot for REST API.
