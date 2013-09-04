@@ -1,3 +1,71 @@
+Here we are going to set the standard methods which go into all models.  These methods will allow for basic CRUD functionality to exist without having to make up new methodology each time.
+
+Here is an example model with the example methods:
 ```
-test
+var ProjectModel = Backbone.Model.extend({
+
+    defaults: {
+      title       : null,
+      description : null,
+      archived    : false
+    },
+
+    initialize: function () {
+      // Here we proxy update, get, save (POST/PUT/GET), etc into these two simple
+      // ideas.
+      this.initializeProjectFetchListener();
+      this.initializeProjectSaveListener();
+    },
+   
+    // Standard URLRoot for REST API.
+    urlRoot: '/project',
+
+    initializeProjectFetchListener: function () {
+      var self = this;
+
+      // With this now we can call project:model:fetch and pass
+      // in the ID, and automatically get back the attrs for that project model.
+      this.listenTo(this, "project:model:fetch", function (id) {
+        self.get(id);
+      });
+    },
+
+    initializeProjectUpdateListener: function () {
+      var self = this;
+
+      // With this we can call this event, and pass in the formData
+      // in the form of var data = { title: $(".title").val(), other: '..' }
+      // And it will handle the rest.  The only critical factor here is that the 
+      // passed in data must match the database schema.
+      this.listenTo(this, "project:model:update", function (data) {
+        self.update(data);
+      });
+    },
+
+    update: function (data) {
+      var self = this;
+
+      this.save({ 
+        title: data['title'],
+        description: data['description']
+      }, { success: function () {
+          // This allows us to expect this event on the front-end 
+          // view layer and on update of this event, update the DOM.
+          // In this case we don't need to return the model through the
+          // event to the DOM, because update is just a PUT on an existing model.
+          self.trigger("project:save:success");
+        }
+      });
+    },
+
+    get: function (id) {
+      var self = this;
+
+      this.fetch({ id: id,
+        success: function (data) {
+          self.trigger("project:model:fetch:success", data);
+        }
+      })
+    }
+
 ```
