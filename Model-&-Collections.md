@@ -1,5 +1,7 @@
 Here we are going to set the standard methods which go into all models.  These methods will allow for basic CRUD functionality to exist without having to make up new methodology each time.
 
+To Note: Model = /GET/:id & /PUT/:id, Collection = POST & /GET 
+
 Here is an example model with the example methods:
 ```
 var ProjectModel = Backbone.Model.extend({
@@ -61,7 +63,9 @@ var ProjectModel = Backbone.Model.extend({
 
     get: function (id) {
       var self = this;
-
+      
+      // NOTE: Using the UrlRoot allows us to pass in an ID to fetch 
+      // individual models.
       this.fetch({ id: id,
         success: function (data) {
           self.trigger("project:model:fetch:success", data);
