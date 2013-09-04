@@ -123,3 +123,7 @@ var ProjectsCollection = Backbone.Collection.extend({
 
   });
 ```
+
+TODO: 
+
+- Experiment with putting these methods on a base_model, and base_collection and then extend off of it.  There are some problems with contextualizing that though (IE: this, self, etc).  
