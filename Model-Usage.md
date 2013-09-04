@@ -11,6 +11,9 @@ var ProjectModel = Backbone.Model.extend({
     },
 
     initialize: function () {
+      // GET, and PUT
+      // NOTE: Create is not here (POST) because that happens on the
+      // Collection level.
       this.initializeProjectFetchListener();
       this.initializeProjectUpdateListener();
     },
