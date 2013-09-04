@@ -2,7 +2,8 @@ Here we are going to set the standard methods which go into all models.  These m
 
 To Note: Model = /GET/:id & /PUT/:id, Collection = POST & /GET 
 
-TL;DR = Events to use: 
+TL;DR = Events to use:
+ 
 Collection:
 ```
 "modelName:save", "modelName:save:success"
