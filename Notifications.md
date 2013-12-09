@@ -59,3 +59,4 @@ Deliveries will be managed in-memory with a Delivery Manager responsible for iss
       * Delivery model save callback functions instantiate a temporary Delivery listener for the corresponding new model. This listener will respond to a Delivery Delivered event
 
    * Delivery Builders or Builder are/is singletons or a singleton with factory functions 
+(Last portion of process TBD)
