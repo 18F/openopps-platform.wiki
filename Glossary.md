@@ -12,7 +12,7 @@ Project owner: a user who created a project, or was added by the project creator
 
 User: anyone with a profile on the site who is not an administrator. Users can be requestors for some opportunities, volunteers for others as well as project owners
 
-Supervisor: whomever a volunteer reports to
+Supervisor: whomever a volunteer reports to at their normal job
 
 
 
