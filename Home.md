@@ -6,7 +6,6 @@ Development Resources:
 
 Background on Midas and using the Midas Repo:
 - [Glossary](https://github.com/Innovation-Toolkit/midas/wiki/Glossary)
-
 - [Logging issues, features, enhancements and user stories](https://github.com/Innovation-Toolkit/midas/wiki/Logging-issues,-features,-enhancements-and-user-stories)
 
 Visual Design:
