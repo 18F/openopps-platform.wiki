@@ -8,4 +8,5 @@ Issues should be logged for the following:
 
 - Question: general catch-all for questions
 
-
+--
+User stories, aka business requirements, should be presented on the Midas wiki for refinement. They should only be logged as an enhancement when they are ready to be coded. 
