@@ -1,8 +1,8 @@
-### Application Components and Architecture:
+### Application Components and Architecture
 
 - [Tags](Tags)
 
-### Development Resources:
+### Development Resources
 
 - [Backbone Best Practices (Specific to Midas)](Backbone-Best-Practices)
 - [Modal Component Usage](Modal-Component)
