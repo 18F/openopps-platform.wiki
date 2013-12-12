@@ -8,7 +8,7 @@
 - [Modal Component Usage](Modal-Component)
 - [Models and Collections](Models-&-Collections)
 
-### Background on Midas and using the Midas Repo:
+### Participating in Midas Development
 
 - [Glossary](Glossary)
 - [Logging issues, features, enhancements and user stories](Logging-issues,-features,-enhancements-and-user-stories)
