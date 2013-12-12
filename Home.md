@@ -4,14 +4,14 @@
 
 ### Development Resources
 
-- [Backbone Best Practices (Specific to Midas)](Backbone-Best-Practices)
-- [Modal Component Usage](Modal-Component)
-- [Models and Collections](Models-&-Collections)
+- [Backbone Best Practices (Specific to Midas)](wiki/Backbone-Best-Practices)
+- [Modal Component Usage](wiki/Modal-Component)
+- [Models and Collections](wiki/Models-&-Collections)
 
 ### Participating in Midas Development
 
-- [Glossary](Glossary)
-- [Logging issues, features, enhancements and user stories](Logging-issues,-features,-enhancements-and-user-stories)
+- [Glossary](wiki/Glossary)
+- [Logging issues, features, enhancements and user stories](wiki/Logging-issues,-features,-enhancements-and-user-stories)
 
 ### Visual Design:
 
