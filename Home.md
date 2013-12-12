@@ -1,6 +1,6 @@
 ### Application Components and Architecture
 
-- [Tags](Tags)
+- [Tags](wiki/Tags)
 
 ### Development Resources
 
