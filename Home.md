@@ -18,5 +18,4 @@
 ** TBD **
 
 ### User Interface Design: 
-
-- [Landing Page - Section to define the Midas Concept](https://drive.google.com/file/d/0B5RQVyxvs75zakhDckRpOVRRNnM/edit?usp=sharing)
+- [Landing page](wiki/Landing page)
