@@ -13,9 +13,8 @@
 - [Glossary](wiki/Glossary)
 - [Logging issues, features, enhancements and user stories](wiki/Logging-issues,-features,-enhancements-and-user-stories)
 
-### Visual Design:
-
-** TBD **
-
-### User Interface Design: 
+### User Interface/ Experience Design: 
 - [Landing page](wiki/Landing page)
+
+### Policies
+- [Sample terms of service](wiki/Terms of Service)
