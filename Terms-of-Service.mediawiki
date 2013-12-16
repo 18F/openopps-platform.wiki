@@ -7,69 +7,62 @@ Draft Terms of Service
 #Other
 
 ==1. Privacy Policy==
-CrowdWork conforms to privacy rules and regulations as set out by the United States Department of State and the [[Foreign Affairs Manual]] (FAM). This includes but is not limited to the following:<br>
+Midas conforms to privacy rules and regulations as set out by the United States Department of XX. This includes but is not limited to the following:<br>
 
-#CrowdWork will ensure that personally identifiable information ([[PII]]) (see 5 FAM 463) is appropriately protected when collected, maintained and/or disseminated. The Department will not use CrowdWork to solicit and collect sensitive PII from individuals. Sensitive PII is a specific set of PII data elements, such as Social Security numbers or dates of birth, for which loss of confidentiality, integrity, or availability could be expected to have at least a serious adverse effect on the individual based on an overall assessment of data element sensitivity, distinguishability, context of use of the PII, and the legal duty to protect the PII.<br>
-#Users will be notified of the purpose and use of any PII collected by CrowdWork, regardless whether the PII is covered by the Privacy Act (see 5 FAM 460). Users will be notified whether the Department, independent of the collection by the social media platform, will collect and maintain this information in any capacity. PII will only be used in accordance with its permissible statutory purpose. Information collected for one purpose will not be used for another purpose without notice to or consent of the subject of the information.<br>
-#Users are capable of posting unsolicited PII and Privacy Act-covered information on CrowdWork. By default, the user grants permission to the Department to see this information when he or she joins CrowdWork and enters this information.<br>
-#Information placed on CrowdWork is subject to the same Privacy Act restrictions as when releasing non-electronic information.<br>
-#CrowdWork administrators will report and respond to security incidents if they occur, per the guidance in 5 FAM 775. In the event that either PII or national security information is inadvertently lost or disclosed in an unauthorized manner, such loss or disclosure must be reported in accordance with established procedures.<br>
-#CrowdWork uses persistent cookies (e.g., to create user profiles and login information or website usage metrics) and will comply with the Office of Management and Budget Memorandum on persistent cookie usage, as well as Deparment of State social media policies.
-#CrowdWork is built on WordPress, an open source social publishing system. Because CrowdWork is built and hosted on the Department’s own servers, there is no additional third-party platform privacy policy that pertains to users and content.<br>
-#Upon signing up for CrowdWork, users’ information will be used in accordance with guidelines set forth in 5 FAM 772.1. Collected data will be used to fine-tune the design and functionality of the site. The U.S. Department of State may also use data to perform statistical analyses of the collective characteristics, interests, and behaviors of our registered users. CrowdWork does not release protected information to any outside companies, organizations, or governments, nor to any third parties not directly involved with administration and development of the site.<br>
+#Midas will ensure that personally identifiable information ([[PII]]) is appropriately protected when collected, maintained and/or disseminated. The Department will not use Midas to solicit and collect sensitive PII from individuals. Sensitive PII is a specific set of PII data elements, such as Social Security numbers or dates of birth, for which loss of confidentiality, integrity, or availability could be expected to have at least a serious adverse effect on the individual based on an overall assessment of data element sensitivity, distinguishability, context of use of the PII, and the legal duty to protect the PII.<br>
+#Users will be notified of the purpose and use of any PII collected by Midas, regardless whether the PII is covered by the Privacy Act. Users will be notified whether the Department, independent of the collection by the social media platform, will collect and maintain this information in any capacity. PII will only be used in accordance with its permissible statutory purpose. Information collected for one purpose will not be used for another purpose without notice to or consent of the subject of the information.<br>
+#Users are capable of posting unsolicited PII and Privacy Act-covered information on Midas. By default, the user grants permission to the Department to see this information when he or she joins Midas and enters this information.<br>
+#Information placed on Midas is subject to the same Privacy Act restrictions as when releasing non-electronic information.<br>
+#Midas administrators will report and respond to security incidents if they occur, per the guidance in xx. In the event that either PII or national security information is inadvertently lost or disclosed in an unauthorized manner, such loss or disclosure must be reported in accordance with established procedures.<br>
+#Midas uses persistent cookies (e.g., to create user profiles and login information or website usage metrics) and will comply with the Office of Management and Budget Memorandum on persistent cookie usage, as well as Deparment of xx social media policies.
+#Upon signing up for Midas, users’ information will be used in accordance with guidelines set forth in xx. Collected data will be used to fine-tune the design and functionality of the site. The U.S. Department of xx may also use data to perform statistical analyses of the collective characteristics, interests, and behaviors of our registered users. Midas does not release protected information to any outside companies, organizations, or governments, nor to any third parties not directly involved with administration and development of the site.<br>
 
 ==2. Sharing Your Content and Information==
-Participation in CrowdWork is completely voluntary. Users can choose to participate, choose what content to include, and choose how to manage their personal information. The minimum content and information necessary for participation on CrowdWork is certain information from the Global Address List (GAL), such as name, work phone, email address, and title. This information is already accessible to all authorized users through the GAL and the Department SharePoint installation. Users can control other information that is shared using the Edit Profile settings. Additionally:
+Participation in Midas is completely voluntary. Users can choose to participate, choose what content to include, and choose how to manage their personal information. The minimum content and information necessary for participation on Midas is certain information from the Global Address List (GAL), such as name, work phone, email address, and title. This information is already accessible to all authorized users through the GAL and the Department SharePoint installation. Users can control other information that is shared using the Edit Profile settings. Additionally:
 
-Certain information is necessary to process your request for participation in CrowdWork. This information includes elements imported from the Global Address List (GAL). All other information is provided on a voluntary basis.
-Information will be displayed on the U.S. Department of State’s OpenNet, and will be accessible to authorized users of the system.
-Content, information, and activities on CrowdWork are subject to search, monitoring, and analysis. Users may limit the information they provide, recognizing that this may prevent them from taking full advantage of the features of CrowdWork.
-Information entered for the CrowdWork platform will facilitate voluntary professional networking between U.S. Department of State users. Information on CrowdWork is Departmental, not personal.
+Certain information is necessary to process your request for participation in Midas. This information includes elements imported from the Global Address List (GAL). All other information is provided on a voluntary basis.
+Information will be displayed on xx, and will be accessible to authorized users of the system.
+Content, information, and activities on Midas are subject to search, monitoring, and analysis. Users may limit the information they provide, recognizing that this may prevent them from taking full advantage of the features of Midas.
+Information entered for the Midas platform will facilitate voluntary sharing of work between U.S. Department of xx users. Information on Midas is Departmental, not personal.
 The Department will monitor user-generated content (UGC) and will monitor for clearly inappropriate content (see Users’ Rights and Responsibilites below). Site administrators will remove content found to be in violation of any laws, rules, or regulations, if found to be a security breach, or in violation of this terms of use agreement.
 All user-generated content is subject to the policies and guidelines on records management. Site administrators will be responsible for the archiving of material in accordance with approved records disposition schedules. This includes but is not limited to:
 Content records including entries, comments, blog posts, links, videos, and other social media communications;
 Site management and operations records including design, policy and procedures, and other web management records.
 Content will be archived in accordance with records management guidelines and policies.
 3. Users’ Rights and Responsibilities
-CrowdWork is a professional networking service for personnel who are authorized to use the Department of State intranet (OpenNet). Users are expected to maintain professional behavior, and to abide by all workplace rules and regulations. These include but are not limited to:
+Midas is a crowd-work marketplace for personnel who are authorized to use it. Users are expected to maintain professional behavior, and to abide by all workplace rules and regulations. These include but are not limited to:
 
 User-generated content must be relevant and accurate. Users must keep their language, conduct, and contributions professional, civil, and to the point.
-Users are responsible for their use of CrowdWork, for any content they post to CrowdWork and for any consequences thereof. When publishing information, the content must:
-Adhere to the content and security policies in 5 FAM 776.3 and 5 FAM 777;
+Users are responsible for their use of Midas, for any content they post to Midas and for any consequences thereof. When publishing information, the content must:
+Adhere to the content and security policies in xx;
 Not promote a personal business or political point of view.
-Users will adhere to copyright considerations as outlined in 5 FAM 794:
-Copyrighted materials must be used only in accordance with current copyright laws, which typically require permission from the copyright owner. Refer to 5 FAM 490, Use of Copyrighted Material, for specific policy in this area.
-Public information produced by the Department and published on social media sites or applications cannot be copyrighted and is in the public domain. No copyright insignia or statement should appear on CrowdWork.
-Consistent with 5 FAM 776.4, any user-posted content must be Section 508 compliant. If users post audio, video or multimedia files, the files must have transcripts, text descriptions or captioning, respectively. These should be on the same site as the file itself.
-CrowdWork is an UNCLASSIFIED service. Users will not reveal:
+Users will adhere to copyright considerations as outlined in xx:
+Copyrighted materials must be used only in accordance with current copyright laws, which typically require permission from the copyright owner. Refer to xx, Use of Copyrighted Material, for specific policy in this area.
+Public information produced by the Department and published on social media sites or applications cannot be copyrighted and is in the public domain. No copyright insignia or statement should appear on Midas.
+Consistent with xx, any user-posted content must be Section 508 compliant. If users post audio, video or multimedia files, the files must have transcripts, text descriptions or captioning, respectively. These should be on the same site as the file itself.
+Midas is an UNCLASSIFIED service. Users will not reveal:
 Classified information
 Sensitive But Unclassified (SBU) information
 Not Releasable to Foreign Nationals (NOFORN) information
 For Official Use Only (FOUO) information
 Personally Identifiable Information (PII) of other people
 Sensitive Personally Identifiable Information (PII) about themselves
-Users are not permitted to post advertising or solicitation of any kind. Users may post links, but only for informational, not promotional, purposes. When non-Federal links are provided, it will be with the understanding that the links contained are for informational purposes only and do not necessarily reflect the views or endorsement of the U.S. Government or the U.S. Department of State; and
+Users are not permitted to post advertising or solicitation of any kind. Users may post links, but only for informational, not promotional, purposes. When non-Federal links are provided, it will be with the understanding that the links contained are for informational purposes only and do not necessarily reflect the views or endorsement of the U.S. Government or the U.S. Department of xx; and
 Users will not upload viruses or other malicious code.
 Users will not solicit login information or access an account belonging to someone else.
 Users will not bully, intimidate, or harass any user.
-Users will not use CrowdWork to engage in unlawful, misleading, malicious, or discriminatory actions.
-Users will not post content or take any action on CrowdWork that infringes or violates someone else’s rights or otherwise violates the law.
-CrowdWork administrators reserve the right to remove any content or information posted on CrowdWork if it is determined to violate the Terms of Use Agreement.
-Repeated violation of these Terms of Use may result in termination of the user’s participation in CrowdWork.
+Users will not use Midas to engage in unlawful, misleading, malicious, or discriminatory actions.
+Users will not post content or take any action on Midas that infringes or violates someone else’s rights or otherwise violates the law.
+Midas administrators reserve the right to remove any content or information posted on Midas if it is determined to violate the Terms of Use Agreement.
+Repeated violation of these Terms of Use may result in termination of the user’s participation in Midas.
 ==4. Changes==
-CrowdWork may change its terms of use and privacy policy. Any change will be posted on the website so that users will always know what information is gathered and how it is used.
-CrowdWork can make changes for legal or administrative reasons, or to correct an inaccurate statement, upon notice without opportunity to comment.
+Midas may change its terms of use and privacy policy. Any change will be posted on the website so that users will always know what information is gathered and how it is used.
+Midas can make changes for legal or administrative reasons, or to correct an inaccurate statement, upon notice without opportunity to comment.
 ==5. Termination==
 Users may delete their account at any time.
-CrowdWork reserves the right to delete any-and-all retained account data related to site visits from shared accounts. If you would like to request an exception, please contact '''corridor'''_admin@state.gov for assistance.
+Midas reserves the right to delete any-and-all retained account data related to site visits from shared accounts. If you would like to request an exception, please contact xx for assistance.
 ==6. Other==
-These Terms of Use do not supercede any existing Department policies or regulations.
-Any questions about the information contained herein can be asked using our contact form or by emailing [mailto:'''corridor'''_admin@state.gov] '''corridor'''_admin@state.gov.
-As with other Department of State programs, unauthorized or improper use of CrowdWork may result in disciplinary action as well as civil or criminal penalties.
+These Terms of Use do not supersede any existing Department policies or regulations.
+Any questions about the information contained herein can be asked using our contact form or by emailing xx
+As with other Department of xx programs, unauthorized or improper use of Midas may result in disciplinary action as well as civil or criminal penalties.
 
-==Related Diplopedia Articles==
-* [[PII]]
-* [[Classified Information]]
-* [[Cybersecurity]]
-<noinclude><center> [[CrowdWork|Return to CrowdWork Portal]] </center> </noinclude>
-[[Category:CrowdWork]]
