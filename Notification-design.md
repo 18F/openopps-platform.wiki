@@ -15,16 +15,20 @@ Rejection text says: Unfortunately you weren't selected to work on [opportunity 
 
 ## P3
 * if you've liked a project, the system will send an email anytime an event is added, an opportunity is added, a file is attached, status changes, or a topic/comment is made (warning:email proliferation). Email should contain the title and description of the project, a statement about what changed (e.g 'A new file has been uploaded to the project xyz', a link to the project and a message saying why the email came 'you are receiving this email because you liked project xyz.' 
-* If you've liked an opportunity, you will get an email anytime a file is added, comments or topics are added, or the status changes (warning:email proliferation) Email should contain the title and description of the op, a statement about what changed (e.g 'A new comment is available for op xyz', a link to the op and a message saying why the email came 'you are receiving this email because you liked op xyz.' 
+* If you've liked an opportunity, you will get an email anytime a file is added, comments or topics are added, or the status changes (warning:email proliferation) Email should contain the title and description of the op, a statement about what changed (e.g 'A new comment is available for op xyz', a link to the op and a message saying why the email came 'you are receiving this email because you liked op xyz.'
+
 
 ## P4
-
+Users that follow another user get emails whenever the followed user creates a project or op, makes comments/adds new topics to an op, or changes their profile information. (warning:email proliferation)
+* Users should be able to configure saved searches that then generate emails whenever new ops or projects are added that match their criteria. 
+* Administrators can configure the system to send emails upon various events: project/op has no activity after a set period of time; user hasn't visited the site for a period of time; etc. 
 
 ## P5
-* Users should get emails whenever new projects or opportunities are added that match their tags 
+* Users should get emails whenever new projects or opportunities are added that match their tags (user configurable)
+
 
 Questions:
 * Should every email include an explanation why it came (e.g 'you are receiving this email because you liked op xyz.')? I vote yes.
 * We should talk about the cost/benefit of building a settings panel where the user can determine the frequency of emails 
 
-**(warning:email proliferation - ideally we would not implement these without the ability to designate whether you want notifications instantly, as a daily digest or as a weekly digest. Otherwise there is a big disincentive to like a project as you may get many emails.)**
+**(warning:email proliferation - ideally we would not implement these without the ability to designate whether you want notifications instantly, as a daily digest or as a weekly digest. Otherwise there is a big disincentive to like a project/op/person as you may get many emails.)**
