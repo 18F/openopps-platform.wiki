@@ -1,25 +1,30 @@
-
 # Email notifications
 These are suggestions, in order of priority:
 ## P1
-* Clicking on the email button for projects generates an email with the project title, description and a link to the project
-* Clicking on the email button for opportunities generates an email with the opportunity madlibs info and a link to the opportunity
-* Clicking on the email button for profiles generates an email with the user's name, title, office and location and a link to the profile
-* Replies to your topics or comments generates an email with the comment and a link to the page
-* (after application/acceptance process is implemented) requestors get an email when a volunteer applies for their opportunity. Email shows the volunteer's name, title, office and location and a link to their profile and the opportunity
-* (after application/acceptance process is implemented) volunteers get an email when the requestor accepts or declines their application. Email should contain a link to the opportunity. 
+* Clicking on the email button for projects generates an email with the project title, description and a link to the project. Text: Your colleague wanted to let you know about this great project. Click on the link to find out more. 
+* Clicking on the email button for opportunities generates an email with the opportunity title, madlibs info and a link to the opportunity. Text: Your colleague wanted to let you know about this great opportunity to help a colleague. Click on the link to find out more. 
+* Clicking on the email button for profiles generates an email with the user's name, title, office and location and a link to the profile. Text: Your colleague wanted to let you know about this interesting person. Click on the link to see their profile. 
+* Replies to your topics or comments generates an email with the project/op title, the comment and a link to the page. Text: Someone replied to you! Click the link below to see the entire discussion. 
+* (after application/acceptance process is implemented) requestors get an email when a volunteer applies to their opportunity. Email shows the volunteer's name, title, office and location and a link to their profile and link to the opportunity. Text should say something like: Congratulations! xyz has applied to work on the opportunity [op title]. Click on the link below and [ do acceptance procedure] to accept this volunteer. 
+* (after application/acceptance process is implemented) volunteers get an email when the requestor accepts or declines their application. Email should contain a link to the opportunity. Acceptance text says: Congratulations, [requestor name] accepted you to work on [opportunity name]. Click below to start!
+Rejection text says: Unfortunately you weren't selected to work on [opportunity name]. But feel free to add your suggestions in the comments section. There are lots of other great opportunities out there. Find one here [link to opportunity browse/search] 
 
 ## P2
-* Project owners should get an email whenever an event is added, an opportunity is added, a file is attached, status changes, or a topic/comment is made (warning:email proliferation) Email should contain the title and description of the project, a statement about what changed (e.g 'A new file has been uploaded to the project xyz', a link to the project and a message saying why the email came 'you are receiving this email because you are an owner of project xyz.' 
-* Requestors should get an email anytime a file is added, comments or topics are added, (warning:email proliferation). Email should contain the title and description of the op, a statement about what changed (e.g 'A new comment is available for op xyz', a link to the op and a message saying why the email came 'you are receiving this email because you liked op xyz.' 
+* Project owners should get an email whenever an event is added to their project, an opportunity is added, a file is attached, status changes, or a topic/comment is made (warning:email proliferation) Email should contain the title and description of the project, a statement about what changed (e.g 'A new file has been uploaded to the project xyz', a link to the project and a message saying why the email came 'you are receiving this email because you are an owner of project xyz.' 
+* Requestors should get an email anytime a file is added to their opportunity, comments or topics are added, (warning:email proliferation). Email should contain the title and description of the op, a statement about what changed (e.g 'A new comment is available for op xyz', a link to the op and a message saying why the email came 'you are receiving this email because you liked op xyz.' 
 
 ## P3
-* if you've liked a project, the system will get an email anytime an event is added, an opportunity is added, a file is attached, status changes, or a topic/comment is made (warning:email proliferation). Email should contain the title and description of the project, a statement about what changed (e.g 'A new file has been uploaded to the project xyz', a link to the project and a message saying why the email came 'you are receiving this email because you liked project xyz.' 
+* if you've liked a project, the system will send an email anytime an event is added, an opportunity is added, a file is attached, status changes, or a topic/comment is made (warning:email proliferation). Email should contain the title and description of the project, a statement about what changed (e.g 'A new file has been uploaded to the project xyz', a link to the project and a message saying why the email came 'you are receiving this email because you liked project xyz.' 
 * If you've liked an opportunity, you will get an email anytime a file is added, comments or topics are added, or the status changes (warning:email proliferation) Email should contain the title and description of the op, a statement about what changed (e.g 'A new comment is available for op xyz', a link to the op and a message saying why the email came 'you are receiving this email because you liked op xyz.' 
 
 ## P4
 
-## P5
 
+## P5
+* Users should get emails whenever new projects or opportunities are added that match their tags 
+
+Questions:
+* Should every email include an explanation why it came (e.g 'you are receiving this email because you liked op xyz.')? I vote yes.
+* We should talk about the cost/benefit of building a settings panel where the user can determine the frequency of emails 
 
 **(warning:email proliferation - ideally we would not implement these without the ability to designate whether you want notifications instantly, as a daily digest or as a weekly digest. Otherwise there is a big disincentive to like a project as you may get many emails.)**
