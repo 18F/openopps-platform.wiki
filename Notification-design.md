@@ -3,8 +3,8 @@ These are suggestions, in order of priority.
 There is an issue open relating to this page: https://github.com/Innovation-Toolkit/midas/issues/76
 I'd prefer if we discussed the page there.
 
-If you must please put comments/suggestins in () after the relevant point, like this: 
-(I think we should change suggestins to suggestions in the sentence above)
+If you must please put comments/suggestins in (()) after the relevant point, like this: 
+((I think we should change suggestins to suggestions in the sentence above))
 
 ## P1
 * Clicking on the email button for projects generates an email with the project title, description and a link to the project. Text: Your colleague wanted to let you know about this great project. Click on the link to find out more. 
