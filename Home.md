@@ -1,3 +1,9 @@
+How to use this wiki:
+-Please create a page for new documents and reference them on this contents page
+-For documents that require discussion/ collaboration, please open a new issue, usually with the 'design' label
+-Page creators should update their pages unless they approve others to make changes. If you must make additions directly to the wiki doc, comment them out in(())
+-To add images you need this hack: 1) Open a new issue; 2)Paste the image into the issue; 3) copy the image link; 4)do not submit the issue; 5) paste the link into your wiki page. The image will now appear inline.
+
 ### Application Components and Architecture
 
 - [Tags](wiki/Tags)
