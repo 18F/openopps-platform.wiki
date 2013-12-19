@@ -1,0 +1,1 @@
+![Mockup - Left Layout](https://lh3.googleusercontent.com/ILbNaMA7LBcKMk59iDYpq2nS-A9ODyGiiMvStKxgDvqRa9FkpCLEFYHGIychV52ZS4fj3JQdp4fWivI9Bfs8DzHK3SADamPJw-4ssd7T5pgOnOVPfmzqtBdBwQ)
