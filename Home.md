@@ -16,6 +16,7 @@
 ### User Interface/ Experience Design: 
 - [Landing page](wiki/Landing page)
 - [Notification design] (wiki/Notification design)
+- [Opportunity page] (wiki/Opportunity page)
 
 ### Policies
 - [Sample terms of service](wiki/Terms of Service)
