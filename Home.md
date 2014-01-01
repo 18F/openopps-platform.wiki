@@ -24,6 +24,7 @@ How to use this wiki:
 - [Notification design] (wiki/Notification design)
 - [Opportunity page] (wiki/Opportunity page)
 - [High Level QA Plan] (wiki/High Level QA Plan)
+- [Styleguide] (wiki/Styleguide)
 
 ### Policies
 - [Sample terms of service](wiki/Terms of Service)
