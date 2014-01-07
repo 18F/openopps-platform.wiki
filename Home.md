@@ -7,13 +7,13 @@ How to use this wiki:
 ### Application Components and Architecture
 
 - [Tags](wiki/Tags)
+- [Notifications](wiki/Notifications)
 
 ### Development Resources
 
 - [Backbone Best Practices (Specific to Midas)](wiki/Backbone-Best-Practices)
 - [Modal Component Usage](wiki/Modal-Component)
 - [Models and Collections](wiki/Models-&-Collections)
-- [Notifications](wiki/Notifications)
 
 ### Participating in Midas Development
 
