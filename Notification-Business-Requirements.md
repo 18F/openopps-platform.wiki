@@ -63,16 +63,18 @@ Project Notifications: Notifications about specific projects the user has signed
 Additionally, Basecamp makes it very clear what types of e-mails people will receive.  I would recommend using very clear and specific language when creating the copy for e-mail notifications.  Below is the copy 37 Signals users to notify Basecamp users about the e-mails they can expect.
 
 Basecamp will send a notification when:
-• You're invited to join a project or calendar
-• You're assigned a to-do task by another user
-• Your assigned task is given a due date and when that due date is changed
-• The day before a task assigned to you is due
-• Someone completes a to-do you created or assigned, unless you opt out
-• When you're included on a message, comment or file notifications
 
-Notifications for discussions and comments
-1. Who gets a notification: When you create a new discussion, you decide who will receive an email notification about it.
-2. Follow-up comments: Basecamp will send notifications about new comments to the same people who received the original message. Update that by clicking "Change" ...... and then selecting or deselecting folks.
+* You're invited to join a project or calendar
+* You're assigned a to-do task by another user
+* Your assigned task is given a due date and when that due date is changed
+* The day before a task assigned to you is due
+* Someone completes a to-do you created or assigned, unless you opt out
+* When you're included on a message, comment or file notifications
+
+Notifications for discussions and comments:
+
+* Who gets a notification: When you create a new discussion, you decide who will receive an email notification about it.
+* Follow-up comments: Basecamp will send notifications about new comments to the same people who received the original message. Update that by clicking "Change" ...... and then selecting or deselecting folks.
 
 Alternatively, Yammer doesn't categorize e-mail, but has a list of what types of notifications the user can choose to receive.  A list like this provides clarity to the user so they are not surprised by the e-mails they receive.
 
@@ -80,9 +82,10 @@ Preference Notifications:  Preference notifications inform the user about specif
 
 Opt-Out
 Project Specific E-mails
--Project X
--Project Y
--Project Z
+- Project X
+- Project Y
+- Project Z
+
 All Notification E-mails
 
 Default options
@@ -103,10 +106,13 @@ Additionally, there are other options for notification including instant messagi
 
 E-mail Elements
 Design
-•Faces: The Midas site already uses faces, but I wanted to point out the research that says, "the mere presence of others dramatically changes our behavior."  Faces can be used to reinforce social proof.  When designing e-mail notifications, it might be helpful to include faces of people who are actively using the site or influencers who are organizing projects.
+
+* Faces: The Midas site already uses faces, but I wanted to point out the research that says, "the mere presence of others dramatically changes our behavior."  Faces can be used to reinforce social proof.  When designing e-mail notifications, it might be helpful to include faces of people who are actively using the site or influencers who are organizing projects.
+
 Content to (Re)Engage Users
-•Curiosity: To increase open-up rates, curiosity could be used in both e-mail subject lines and content.  The copy could tease user with a small amount of information and then they would have to log-into the CrowdWork site to find out more.  
-•Normative Updates:  The concept of nudging says “either desirable or undesirable behavior can be increased, at least to some extent, by drawing public attention to what others are doing.” By drawing attention to the number of project the average user completes, or an "elite" user (say the top 2% of users), we might be able to motivate people based on comparison.  Profiling elite users and project successes on a blog or newsletter also falls under this idea.
-•Status Bar and Profile Completeness:  LinkedIn has used the concept of profile completeness as a % to motivate users to fill out their entire profile.  To motivate inactive users or those with incomplete information, LinkedIn sends e-mail reminder that prompts the user to take a next steps, but specifically suggests one action at a time. This sequencing concept helps to motivate people to do things by breaking down into tiny actions.  A profile completeness or status bar could also be built into the profile page itself.
-•Projects You May Be Interested In:  To engage users who have registered, but are not currently active on the site, periodically sending emails on projects of interest.  Again, this could be incorporated into the site itself.
-•Deactivation E-mail: Drawing on a lesson from Facebook, it makes sense to add faces (i.e. you will miss updates from x, y and z) to a deactivation page or e-mail.  "According to Julie Zhou, design manager at Facebook ,this has reduced the deactivation rate by 7%.  At least a million fewer users have deactivated their accounts!" 
+
+* Curiosity: To increase open-up rates, curiosity could be used in both e-mail subject lines and content.  The copy could tease user with a small amount of information and then they would have to log-into the CrowdWork site to find out more.  
+* Normative Updates:  The concept of nudging says “either desirable or undesirable behavior can be increased, at least to some extent, by drawing public attention to what others are doing.” By drawing attention to the number of project the average user completes, or an "elite" user (say the top 2% of users), we might be able to motivate people based on comparison.  Profiling elite users and project successes on a blog or newsletter also falls under this idea.
+* Status Bar and Profile Completeness:  LinkedIn has used the concept of profile completeness as a % to motivate users to fill out their entire profile.  To motivate inactive users or those with incomplete information, LinkedIn sends e-mail reminder that prompts the user to take a next steps, but specifically suggests one action at a time. This sequencing concept helps to motivate people to do things by breaking down into tiny actions.  A profile completeness or status bar could also be built into the profile page itself.
+* Projects You May Be Interested In:  To engage users who have registered, but are not currently active on the site, periodically sending emails on projects of interest.  Again, this could be incorporated into the site itself.
+* Deactivation E-mail: Drawing on a lesson from Facebook, it makes sense to add faces (i.e. you will miss updates from x, y and z) to a deactivation page or e-mail.  "According to Julie Zhou, design manager at Facebook ,this has reduced the deactivation rate by 7%.  At least a million fewer users have deactivated their accounts!" 
