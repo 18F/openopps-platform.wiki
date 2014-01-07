@@ -13,6 +13,7 @@ How to use this wiki:
 - [Backbone Best Practices (Specific to Midas)](wiki/Backbone-Best-Practices)
 - [Modal Component Usage](wiki/Modal-Component)
 - [Models and Collections](wiki/Models-&-Collections)
+- [Notifications](wiki/Notifications)
 
 ### Participating in Midas Development
 
@@ -21,7 +22,7 @@ How to use this wiki:
 
 ### User Interface/ Experience Design: 
 - [Landing page](wiki/Landing page)
-- [Notification design] (wiki/Notification design)
+- [Notification requirements] (wiki/Notification design)
 - [Opportunity page] (wiki/Opportunity page)
 - [High Level QA Plan] (wiki/High Level QA Plan)
 - [Styleguide] (wiki/Styleguide)
