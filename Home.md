@@ -22,7 +22,7 @@ How to use this wiki:
 
 ### User Interface/ Experience Design: 
 - [Landing page](wiki/Landing page)
-- [Notification requirements] (wiki/Notification design)
+- [Notification requirements] (wiki/Notification-Business-Requirements)
 - [Opportunity page] (wiki/Opportunity page)
 - [High Level QA Plan] (wiki/High Level QA Plan)
 - [Styleguide] (wiki/Styleguide)
