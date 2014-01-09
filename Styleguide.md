@@ -25,3 +25,10 @@ Test 3: Dark Blue & Dark Red
 
 Test 4: Light Blue & Dark Red
 ![test4](https://f.cloud.github.com/assets/5484339/1875859/3f5be2a4-7902-11e3-8ab8-230ae26de8d2.png)
+
+**Currently working on to be added**
+- headers & footers for e-mail templates
+- header icon for help
+- new icons
+- buttons
+
