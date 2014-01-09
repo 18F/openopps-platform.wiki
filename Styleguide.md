@@ -7,3 +7,14 @@ Currently, working on a new default project photo. I've posted my brainstorming 
 
 
 ![defaultphoto](https://f.cloud.github.com/assets/5484339/1866230/58b1f054-782b-11e3-8603-fd8272a06fe2.png)
+
+**Testing of Different Color Palettes**
+
+Original Demo:
+![screen shot 2014-01-07 at 10 19 59 pm](https://f.cloud.github.com/assets/5484339/1875753/964a4504-78ff-11e3-85c2-ed66b66a0e75.png)
+
+Test 1: Dark Red & Dark Blue
+![test1](https://f.cloud.github.com/assets/5484339/1875759/9eaae3e8-78ff-11e3-9025-14d76a4752eb.png)
+
+Test 2: Dark Red & Light Blue
+![test2](https://f.cloud.github.com/assets/5484339/1875760/a18e273c-78ff-11e3-8dd0-7a4c7907c41b.png)
