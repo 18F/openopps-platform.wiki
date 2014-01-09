@@ -8,7 +8,7 @@ Currently, working on a new default project photo. I've posted my brainstorming 
 
 ![defaultphoto](https://f.cloud.github.com/assets/5484339/1866230/58b1f054-782b-11e3-8603-fd8272a06fe2.png)
 
-**Testing of Different Color Palettes**
+**Testing of Different Color Palettes** (1/8/2014)
 
 Original Demo:
 ![screen shot 2014-01-07 at 10 19 59 pm](https://f.cloud.github.com/assets/5484339/1875753/964a4504-78ff-11e3-85c2-ed66b66a0e75.png)
