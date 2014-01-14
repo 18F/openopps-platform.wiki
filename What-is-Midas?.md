@@ -1,6 +1,3 @@
-About Midas
-
-
 ### What is Midas?  
 
 This website is a place to help connect federal employees seeking resources and skills with other employees that can supply those resources and skills.
