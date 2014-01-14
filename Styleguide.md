@@ -26,6 +26,12 @@ Test 3: Dark Blue & Dark Red
 Test 4: Light Blue & Dark Red
 ![test4](https://f.cloud.github.com/assets/5484339/1875859/3f5be2a4-7902-11e3-8ab8-230ae26de8d2.png)
 
+Test 5: Tech@State Colors #1
+![test5](https://f.cloud.github.com/assets/5484339/1908229/e431013a-7ced-11e3-97d5-89be8c2baa8f.png)
+
+Test 6: Tech@State Colors #2
+![test6](https://f.cloud.github.com/assets/5484339/1908233/e6ef8ea0-7ced-11e3-8e08-343456517835.png)
+
 **Task Cards Mock-up**
 Some task cards I mocked up awhile back. I will edit accordingly as we decide what is necessary to be displayed on the cards.
 
