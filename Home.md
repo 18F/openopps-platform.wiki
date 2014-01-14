@@ -32,6 +32,9 @@ How to use this wiki:
 - [High Level QA Plan] (wiki/High Level QA Plan)
 - [Styleguide] (wiki/Styleguide)
 
+### Training
+- [What is Midas? ](https://github.com/Innovation-Toolkit/midas/wiki/What-is-Midas%3F) 
+
 ### Policies
 - [Sample terms of service](wiki/Terms of Service)
 
