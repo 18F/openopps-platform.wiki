@@ -29,13 +29,11 @@ Here are a few specific examples: Providing subject matter expertise and guidanc
 ### What’s the difference between a Project and an Opportunity?
 
 In short: Opportunities are things to be done. Projects are collections of Opportunities. Here’s a larger glossary that spells it out a bit further:
-•An Opportunity is a specific task or activity requesting resources and/or task completion. Opportunities are posted by people that are seeking resources. Opportunities get completed by users that can meet that need. Typically, once an Opportunity gets posted, it doesn’t change much until it has been assigned to someone, after which the Opportunity is no longer available.
 
-•A Project is a workspace for communicating and coordinating multiple Opportunities related to a larger effort. Projects tend to be longer-lived than Opportunities and get updated over the life-span of the effort.
-
-•The Opportunity Owner creates a specific opportunity in need of resources and has the ability to edit the opportunity. 
-
-•The Project Owner creates the Project and has the ability to edit and close the project when all activities and Opportunities are completed. 
+- An Opportunity is a specific task or activity requesting resources and/or task completion. Opportunities are posted by people that are seeking resources. Opportunities get completed by users that can meet that need. Typically, once an Opportunity gets posted, it doesn’t change much until it has been assigned to someone, after which the Opportunity is no longer available.
+- A Project is a workspace for communicating and coordinating multiple Opportunities related to a larger effort. Projects tend to be longer-lived than Opportunities and get updated over the life-span of the effort.
+- The Opportunity Owner creates a specific opportunity in need of resources and has the ability to edit the opportunity. 
+- The Project Owner creates the Project and has the ability to edit and close the project when all activities and Opportunities are completed. 
 
 
 
