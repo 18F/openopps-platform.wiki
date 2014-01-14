@@ -51,4 +51,5 @@ A user account is required to post and join Projects and Opportunities. Register
 
 
 ###  Wait… Where did Midas (Beta) come from? Who built and is Administering the site?
-Midas is developed via a partnership between the Department of State & White House Innovation Fellows Program. The Department of State is working to towards a more modern and effective government. To learn more, visit: 
+
+Midas is developed via a partnership between the Department of State's Office of eDiplomacy and [The White House Presidential Innovation Fellows Program](http://wh.gov/innovationfellows). The Department of State is working to towards a more modern and effective government. To learn more, visit: 
