@@ -1,7 +1,8 @@
 This page is for scoping out the elements that will go in an administration module on Midas. Draft and open for comment.
 
-Basic requirements
 ***
+
+**Basic requirements**
 
 User Management
 +Add/suspend/delete users
@@ -24,6 +25,8 @@ Metrics
 +Determine how many projects / ops completed vs incomplete
 +User-definable timeframe for filtering results 
 
-Stretch concepts
 ***
+
+**Stretch concepts**
+
 +Piwik integration
