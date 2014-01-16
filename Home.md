@@ -1,3 +1,5 @@
+This wiki is for Midas specific items. Any information germane to a specific instance of Midas, eg [CrowdWork](https://github.com/USStateDept/midas-crowdwork/wiki),  should go in that instance's wiki.
+
 How to use this wiki:  
 - Please create a page for new documents and reference them on this contents page  
 - For documents that require discussion/ collaboration, please open a new issue, usually with the 'design' label and reference the issue at the top of your wiki page
