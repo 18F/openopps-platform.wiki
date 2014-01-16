@@ -38,4 +38,6 @@ How to use this wiki:
 ### Policies
 - [Sample terms of service](wiki/Terms of Service)
 
+### Administration module
+- [Administration module requirements](wiki/Administration-module-requirements)
 
