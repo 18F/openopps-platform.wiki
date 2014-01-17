@@ -21,7 +21,7 @@ I thought I'd start this page to frame a conversation about projects. There are 
   *Why should the project be completed?  
   *What are the benefits to the organization?
 
-4) **Identify key personnel** - The project charter should note all of the core team members supporting the effort. This should include not only those actively engaged in the day to day decisions, but those who are more indirectly involved, like Senior Managers who have aninterest in project success, external individuals who may be affected by the outcome, or individuals who may have technical expertise that may need to consulted.
+4) **Identify key personnel** - The project charter should note all of the core team members supporting the effort. This should include not only those actively engaged in the day to day decisions, but those who are more indirectly involved, like Senior Managers who have an interest in project success, external individuals who may be affected by the outcome, or individuals who may have technical expertise that may need to consulted.
 
 5) **Identify key project milestones** - The team should work together to identify a list of key project milestones and associated review dates. This list will help to provide a general timeline against which project progress can be assessed. This list does not need to cover all details, but should give any reader a general sense of major activities that must be achieved throughout the life of the project. Remember that the Project Charter is a “living” document; the team will probably not know this information at the time that the project is started and it may need to be filled in at a later time.
 
@@ -35,3 +35,9 @@ Examples:
 
   +Not a SMART goal: Reduce passport processing times.  
   +A SMART goal:We will work to reduce our average passport processing times to less than 10 days by September 2014.
+
+##Midad implementation
+1,2,3 and 5 of the 1CA process items could be implemented as free text fields. 4 could be implemented as a free text field but could also be used to add project owners. The former is preferable. The concept of a project owner differs from a stakeholder or someone who should be consulted.
+
+Recommend creating these as text fields, replacing the big white box (but not the project title). Descriptive text would go in each box explaining the intent. The project title and Challenge Definition would be required but the rest would be optional.  
+Because of the length of these fields, we would probably have to go to a multi-page modal.  
