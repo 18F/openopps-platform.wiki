@@ -18,7 +18,7 @@ I thought I'd start this page to frame a conversation about projects. There are 
 2) **Define project goals** - Project goals should articulate the type of change that should occur as a result of this project. When writing goals, the team should follow SMART goal setting practices. (see below)
 
 3) **Define the project scope** - This 2-4 sentence statement should answer the following questions to help ensure that anyone reading it could quickly understand why the effort is being undertaken.  
-  *Why should the project be completed?
+  *Why should the project be completed?  
   *What are the benefits to the organization?
 
 4) **Identify key personnel** - The project charter should note all of the core team members supporting the effort. This should include not only those actively engaged in the day to day decisions, but those who are more indirectly involved, like Senior Managers who have aninterest in project success, external individuals who may be affected by the outcome, or individuals who may have technical expertise that may need to consulted.
@@ -28,11 +28,10 @@ I thought I'd start this page to frame a conversation about projects. There are 
 ## Smart Goal Setting
 SMART is a goal setting tool the focuses individuals and organizations on developing goals that are Specific, Measurable, Attainable, Relevant, and Time-Bound.
 
-Examples:
-  +Not a SMART goal: We will reduce our NIV backlog.
+Examples:  
+  +Not a SMART goal: We will reduce our NIV backlog.  
   +A SMART goal: To encourage Brazilians to visit the United States, by June 1,
-2013, all applicants for NIVs in Brazil will be able to obtain an
-appointment for an NIV within two weeks.
+2013, all applicants for NIVs in Brazil will be able to obtain an appointment for an NIV within two weeks.
 
-  +Not a SMART goal: Reduce passport processing times.
+  +Not a SMART goal: Reduce passport processing times.  
   +A SMART goal:We will work to reduce our average passport processing times to less than 10 days by September 2014.
