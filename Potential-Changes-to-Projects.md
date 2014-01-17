@@ -36,7 +36,7 @@ Examples:
   +Not a SMART goal: Reduce passport processing times.  
   +A SMART goal:We will work to reduce our average passport processing times to less than 10 days by September 2014.
 
-##Midad implementation
+##Midas implementation
 1,2,3 and 5 of the 1CA process items could be implemented as free text fields. 4 could be implemented as a free text field but could also be used to add project owners. The former is preferable. The concept of a project owner differs from a stakeholder or someone who should be consulted.
 
 Recommend creating these as text fields, replacing the big white box (but not the project title). Descriptive text would go in each box explaining the intent. The project title and Challenge Definition would be required but the rest would be optional.  
