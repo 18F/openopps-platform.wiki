@@ -1,5 +1,15 @@
 Different aspects in regard to the styleguide
 
+![typeface color](https://f.cloud.github.com/assets/5484339/1938309/ff3dbdde-7f44-11e3-81c5-6956f9df604b.png)
+
+![projectbrowse](https://f.cloud.github.com/assets/5484339/1938321/7a1cc086-7f45-11e3-90eb-678cc013c3b7.png)
+
+![opportunitiesbrowse](https://f.cloud.github.com/assets/5484339/1938322/7cb783e4-7f45-11e3-97c3-b4177fb50ad5.png)
+
+![defaultphoto](https://f.cloud.github.com/assets/5484339/1938323/7ef73eba-7f45-11e3-8ee3-241b7ac2c2d3.png)
+
+![icons taskcards](https://f.cloud.github.com/assets/5484339/1938324/81ca27d8-7f45-11e3-85d2-9c83c03cc6dc.png)
+
 **Default Photo for Projects**
 Currently, working on a new default project photo. I've posted my brainstorming and sketches and have attached the digitized version as well (1/7/2014)
 
