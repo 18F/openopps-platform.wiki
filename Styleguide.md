@@ -1,4 +1,4 @@
-Different aspects in regard to the styleguide
+Styleguide v1, January 2014
 
 ![typeface color](https://f.cloud.github.com/assets/5484339/1938309/ff3dbdde-7f44-11e3-81c5-6956f9df604b.png)
 
@@ -9,6 +9,8 @@ Different aspects in regard to the styleguide
 ![defaultphoto](https://f.cloud.github.com/assets/5484339/1938323/7ef73eba-7f45-11e3-8ee3-241b7ac2c2d3.png)
 
 ![icons taskcards](https://f.cloud.github.com/assets/5484339/1938324/81ca27d8-7f45-11e3-85d2-9c83c03cc6dc.png)
+
+__________________________________________________________________________
 
 **Default Photo for Projects**
 Currently, working on a new default project photo. I've posted my brainstorming and sketches and have attached the digitized version as well (1/7/2014)
@@ -47,9 +49,4 @@ Some task cards I mocked up awhile back. I will edit accordingly as we decide wh
 
 ![projectbox2_11-3 1](https://f.cloud.github.com/assets/5484339/1875913/d64ae182-7903-11e3-9c55-db7ccbff110e.png)
 
-**Currently working on to be added:**
-- headers & footers for e-mail templates
-- header icon for help
-- new icons
-- buttons
 
