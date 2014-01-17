@@ -1,5 +1,7 @@
 Styleguide v1, January 2014
 
+![midas-logo](https://f.cloud.github.com/assets/5484339/1938497/4943e65a-7f4b-11e3-9c58-3b167cecfda3.png)
+
 ![typeface color](https://f.cloud.github.com/assets/5484339/1938309/ff3dbdde-7f44-11e3-81c5-6956f9df604b.png)
 
 ![projectbrowse](https://f.cloud.github.com/assets/5484339/1938321/7a1cc086-7f45-11e3-90eb-678cc013c3b7.png)
