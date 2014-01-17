@@ -1,4 +1,5 @@
 I thought I'd start this page to frame a conversation about projects. There are three issues up for discussion:
+
 1) Should we make changes to the project descriptions to help users shape and define projects? (and thereby align the creation process with the opportunity madlib model)
 
 2) If yes, is the 1CA model for defining a project appropriate?
