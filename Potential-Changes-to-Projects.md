@@ -17,7 +17,7 @@ I thought I'd start this page to frame a conversation about projects. There are 
 
 2) **Define project goals** - Project goals should articulate the type of change that should occur as a result of this project. When writing goals, the team should follow SMART goal setting practices. (see below)
 
-3) **Define the project scope** - This 2-4 sentence statement should answer the following questions to help ensure that anyone reading it could quickly understand why the effort is being undertaken.
+3) **Define the project scope** - This 2-4 sentence statement should answer the following questions to help ensure that anyone reading it could quickly understand why the effort is being undertaken.  
   *Why should the project be completed?
   *What are the benefits to the organization?
 
