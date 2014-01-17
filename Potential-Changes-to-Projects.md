@@ -18,7 +18,9 @@ I thought I'd start this page to frame a conversation about projects. There are 
 2) **Define project goals** - Project goals should articulate the type of change that should occur as a result of this project. When writing goals, the team should follow SMART goal setting practices. (see below)
 
 3) **Define the project scope** - This 2-4 sentence statement should answer the following questions to help ensure that anyone reading it could quickly understand why the effort is being undertaken.
+
 +Why should the project be completed?
+
 +What are the benefits to the organization?
 
 4) **Identify key personnel** - The project charter should note all of the core team members supporting the effort. This should include not only those actively engaged in the day to day decisions, but those who are more indirectly involved, like Senior Managers who have aninterest in project success, external individuals who may be affected by the outcome, or individuals who may have technical expertise that may need to consulted.
