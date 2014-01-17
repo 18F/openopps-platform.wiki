@@ -1,6 +1,8 @@
 I thought I'd start this page to frame a conversation about projects. There are three issues up for discussion:
 1) Should we make changes to the project descriptions to help users shape and define projects? (and thereby align the creation process with the opportunity madlib model)
+
 2) If yes, is the 1CA model for defining a project appropriate?
+
 3)Do we need another concept for operations, or can we work this into the project model?
 
 1) @mattlesnake would say that we should make the project descriptions more detailed. We said we didn't like the big white box, but then we made one for projects. We're basically giving users free reign to put anything in there and not helping them communicate key information about the project that other users would find extremely useful. 
@@ -11,10 +13,25 @@ I thought I'd start this page to frame a conversation about projects. There are 
 
 ## **1CA processes**
 1) **Challenge defintion** - Develop a 1 to 2 sentence statement that clearly identifies the specific challenge that will be addressed.
-2) **Define project goals** - Project goals should articulate the type of change that should occur as a result of this project. When writing goals, the team should follow SMART goal setting practices.
-3) **Define the project scope** - This 2-4 sentence statement should answer the following questions to help ensure that anyone reading it could quickly
-understand why the effort is being undertaken.
+
+2) **Define project goals** - Project goals should articulate the type of change that should occur as a result of this project. When writing goals, the team should follow SMART goal setting practices. (see below)
+
+3) **Define the project scope** - This 2-4 sentence statement should answer the following questions to help ensure that anyone reading it could quickly understand why the effort is being undertaken.
 +Why should the project be completed?
 +What are the benefits to the organization?
+
 4) **Identify key personnel** - The project charter should note all of the core team members supporting the effort. This should include not only those actively engaged in the day to day decisions, but those who are more indirectly involved, like Senior Managers who have aninterest in project success, external individuals who may be affected by the outcome, or individuals who may have technical expertise that may need to consulted.
+
 5) **Identify key project milestones** - The team should work together to identify a list of key project milestones and associated review dates. This list will help to provide a general timeline against which project progress can be assessed. This list does not need to cover all details, but should give any reader a general sense of major activities that must be achieved throughout the life of the project. Remember that the Project Charter is a “living” document; the team will probably not know this information at the time that the project is started and it may need to be filled in at a later time.
+
+## Smart Goal Setting
+SMART is a goal setting tool the focuses individuals and organizations on developing goals that are Specific, Measurable, Attainable, Relevant, and Time-Bound.
+
+Examples:
++Not a SMART goal: We will reduce our NIV backlog.
++A SMART goal: To encourage Brazilians to visit the United States, by June 1,
+2013, all applicants for NIVs in Brazil will be able to obtain an
+appointment for an NIV within two weeks.
+
++Not a SMART goal: Reduce passport processing times.
++A SMART goal:We will work to reduce our average passport processing times to less than 10 days by September 2014.
