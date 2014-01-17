@@ -1,0 +1,20 @@
+I thought I'd start this page to frame a conversation about projects. There are three issues up for discussion:
+1) Should we make changes to the project descriptions to help users shape and define projects? (and thereby align the creation process with the opportunity madlib model)
+2) If yes, is the 1CA model for defining a project appropriate?
+3)Do we need another concept for operations, or can we work this into the project model?
+
+1) @mattlesnake would say that we should make the project descriptions more detailed. We said we didn't like the big white box, but then we made one for projects. We're basically giving users free reign to put anything in there and not helping them communicate key information about the project that other users would find extremely useful. 
+
+2) 1CA created project initiation processes to help non-project managers think about how to effectively initiate and plan for projects. While these are State materials, I believe they are general enough for any organization and are not State-specific. The added benefit for State of utilizing these methods is that we would be aligned with Consular Affairs' goals, which would encourage consular staff to use the tool (and Consular JOs are a key volunteer group). Generally it would sharpen the projects descriptions and communicate much more clearly to potential volunteers exactly what the goals and aims of the project are. (Details on 1CA methods below)
+
+3) Another longer-term question is how do we handle processes that are more operational than project based? Projects have discrete boundaries in time and resources. Operations are continuous. The needs of both may be different. EG the fraud section in India would like to use the platform to coordinate their work with other missions in India. This would create a project that might exist for years. The topic list could get very large (perhaps requiring functionality to spring topics open and closed) there might be hundreds of opportunties (and the resulting challenge in sorting them) etc. This is a much longer-term concern that we wont debate and modify with until we have data from users. However, we should factor this into our thinking when we make decisions abotu 1&2. 
+
+## **1CA processes**
+1) **Challenge defintion** - Develop a 1 to 2 sentence statement that clearly identifies the specific challenge that will be addressed.
+2) **Define project goals** - Project goals should articulate the type of change that should occur as a result of this project. When writing goals, the team should follow SMART goal setting practices.
+3) **Define the project scope** - This 2-4 sentence statement should answer the following questions to help ensure that anyone reading it could quickly
+understand why the effort is being undertaken.
++Why should the project be completed?
++What are the benefits to the organization?
+4) **Identify key personnel** - The project charter should note all of the core team members supporting the effort. This should include not only those actively engaged in the day to day decisions, but those who are more indirectly involved, like Senior Managers who have aninterest in project success, external individuals who may be affected by the outcome, or individuals who may have technical expertise that may need to consulted.
+5) **Identify key project milestones** - The team should work together to identify a list of key project milestones and associated review dates. This list will help to provide a general timeline against which project progress can be assessed. This list does not need to cover all details, but should give any reader a general sense of major activities that must be achieved throughout the life of the project. Remember that the Project Charter is a “living” document; the team will probably not know this information at the time that the project is started and it may need to be filled in at a later time.
