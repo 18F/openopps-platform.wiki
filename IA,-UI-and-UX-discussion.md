@@ -1,13 +1,13 @@
 This page is for general ideas on changes and upgrades to the information architecture, user interface design and user experience design. 
 
 # Search
-See issues #101 and #78
+See issues #101 and #78  
 
 +Recommend that search integrate a free text search capability. Need ui proposal. 
 
 
 # Reconciling project edit/ project edit / opportunity edit
-See issues #29
+See issue #29  
 There are some inconsistencies in how you edit these three pages. We need an editing paradigm that is consistent.
 
 I especially don't like how after you edit project, you can save changes or view project. It's not clear what the difference is between these and which option I should choose after I edit my project. 
