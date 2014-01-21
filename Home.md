@@ -27,7 +27,8 @@ How to use this wiki:
 - [Glossary](wiki/Glossary)
 - [Logging issues, features, enhancements and user stories](wiki/Logging-issues,-features,-enhancements-and-user-stories)
 
-### User Interface/ Experience Design: 
+### User Interface/ Experience Design:
+- [General discussion of new issues](wiki/IA, UI and UX discussion) 
 - [Landing page](wiki/Landing page)
 - [Notification requirements] (wiki/Notification-Business-Requirements)
 - [Opportunity page] (wiki/Opportunity page)
