@@ -5,7 +5,7 @@ This website is a place to help connect federal employees seeking resources and 
 
 ### How does it work? 
 
-Midas allows Department staff to post small tasks (“Opportunities”) for other Department staff to complete. Do you have a hundred little things on your to-do list that you can’t seem to get to? Post them as Opportunities to this site: Describe the skillets required, the estimated time it’ll take for someone to complete it, and other information relevant to completing the task.
+Midas allows Department staff to post small tasks (“Opportunities”) for other Department staff to complete. Do you have a hundred little things on your to-do list that you can’t seem to get to? Post them as Opportunities to this site: Describe the skills required, the estimated time it’ll take for someone to complete it, and other information relevant to completing the task.
 
 Maybe you seek a specific expertise, such as that related to 508 compliance or security. Or maybe you just need someone to transcribe a video or take notes during a conference call.
 
