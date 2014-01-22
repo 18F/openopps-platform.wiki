@@ -14,5 +14,5 @@ User: anyone with a profile on the site who is not an administrator. Users can b
 
 Supervisor: whomever a volunteer reports to at their normal job
 
-
+Tags: user-definable and configurable keywords associated with people, projects and opportunities. 
 
