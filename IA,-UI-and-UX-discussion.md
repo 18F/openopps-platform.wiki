@@ -16,7 +16,7 @@ I especially don't like how after you edit project, you can save changes or view
 # Tag creation
 Tag creation is not entirely intuitive. When you type a new tag and it doesn't exist, it's not immediately clear whether you click add tag or create tag.  Once you click create tag, the modal is clear. This model works, but it takes some user learning to figure it out. Is there a better way? 
 
-[See #107](https://github.com/Innovation-Toolkit/midas/issues/107)
+[See issue #107](https://github.com/Innovation-Toolkit/midas/issues/107)
 
 # Linking opportunities to projects
 See issue #80
