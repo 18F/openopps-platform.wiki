@@ -5,6 +5,8 @@ See issues [#101](https://github.com/Innovation-Toolkit/midas/issues/101) and [#
 
 +Recommend that search integrate a free text search capability. Need ui proposal. 
 
++ Recommend that Search page retains search criteria when using the back button on a Detail Page that was accessed from the Search Results. Current behavior = resets search. Desired Behavior = retain keywords and result set.
+
 
 # Reconciling project edit/ project edit / opportunity edit
 See issue [#29](https://github.com/Innovation-Toolkit/midas/issues/29)  
@@ -21,3 +23,12 @@ Tag creation is not entirely intuitive. When you type a new tag and it doesn't e
 # Linking opportunities to projects
 See issue [#80](https://github.com/Innovation-Toolkit/midas/issues/80)
 We need to be able to link ops to projects within op creation, and on the project and op edit screens. 
+
+# Visual Design
++ Recommend that the color treatment at the Header of a card be minimized (see Style Guide: Task Cards Mock-up at page bottom). Efficiency gain can be used for location or "owner" name or similar.
+
++ Recommend making icons for topics smaller to match height of text.
+
++ Question: is the image inclusion on a card delivering value and distinguishing enough detail of an opportunity for users to quickly discern whether its aligned with their interest?
+
+
