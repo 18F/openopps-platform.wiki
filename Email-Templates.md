@@ -5,8 +5,9 @@ A second draft of e-mail templates(4/5) for the following:
 * Task: Notify owner when someone posts a comment or reply
 * Task: Notify the parent of a comment when someone posts a reply (e.g., Joe replied to Matt, Matt gets notified)
 * Task: Notify the owner when a user volunteers for the task
+*  For a user generated notification when they click on the ‘email’ button.
 
-![calltoactiontemplates 1](https://cloud.githubusercontent.com/assets/5484339/2627812/64bedbc6-be14-11e3-9698-cbad8ae60c09.png)
+![calltoactiontemplates 2](https://cloud.githubusercontent.com/assets/5484339/2627884/b207d7fa-be16-11e3-9e61-09cfc1e1820d.png)
 
 A first draft of e-mail templates (2/28). A third template, "Survey," will be completed once I know whether the survey itself is embedded in the e-mail.
 
