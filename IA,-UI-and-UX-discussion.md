@@ -23,6 +23,7 @@ Tag creation is not entirely intuitive. When you type a new tag and it doesn't e
 # Linking opportunities to projects
 See issue [#80](https://github.com/Innovation-Toolkit/midas/issues/80)
 We need to be able to link ops to projects within op creation, and on the project and op edit screens. 
+(April 7, 2014) This is now done in sprint 11.
 
 # Visual Design
 + Recommend that the color treatment at the Header of a card be minimized (see Style Guide: Task Cards Mock-up at page bottom). Efficiency gain can be used for location or "owner" name or similar.
@@ -31,7 +32,7 @@ We need to be able to link ops to projects within op creation, and on the projec
 
 + Question: is the image inclusion on a card delivering value and distinguishing enough detail of an opportunity for users to quickly discern whether its aligned with their interest?
 
-# Opportunity Madlibs UX
-I find it awkward that the description of the opportunity is the last item added through the madlib. I expected it to be the field immediately after the title. Sandra Yeaman
+# Opportunity Madlibs UI
+{April 9, 2014) I find it awkward that the description of the opportunity is the last item added through the madlib. I expected it to be the field immediately after the title. Sandra Yeaman
 
 
