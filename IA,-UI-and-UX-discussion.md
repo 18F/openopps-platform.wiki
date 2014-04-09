@@ -22,8 +22,9 @@ Tag creation is not entirely intuitive. When you type a new tag and it doesn't e
 
 # Linking opportunities to projects
 See issue [#80](https://github.com/Innovation-Toolkit/midas/issues/80)
-We need to be able to link ops to projects within op creation, and on the project and op edit screens. 
-(April 7, 2014) This is now done in sprint 11.
+We need to be able to link ops to projects within op creation, and on the project and op edit screens.
+ 
+(April 7, 2014) Incorporated in sprint 11.
 
 # Visual Design
 + Recommend that the color treatment at the Header of a card be minimized (see Style Guide: Task Cards Mock-up at page bottom). Efficiency gain can be used for location or "owner" name or similar.
@@ -33,6 +34,9 @@ We need to be able to link ops to projects within op creation, and on the projec
 + Question: is the image inclusion on a card delivering value and distinguishing enough detail of an opportunity for users to quickly discern whether its aligned with their interest?
 
 # Opportunity Madlibs UI
-{April 9, 2014) I find it awkward that the description of the opportunity is the last item added through the madlib. I expected it to be the field immediately after the title. Sandra Yeaman
+{April 9, 2014) I find it awkward that the description of the opportunity is the last item added through the madlib. I expected it to be the field immediately after the title. I have to consider the full description in order to select the right options for the rest of the madlibs in any case. Sandra Yeaman
+
+# Order of Opportunities on the Project page
+(April 9, 2014) While the order the Opportunities appear on the page that list all Opportunities is controlled by which was last modified, I cannot figure out how the order of the Opportunities is determined on the Project page. It isn't chronological or reverse chronological. Some appear in reverse chronological order. Some appear in chronological order, but occasionally one is dropped into the middle of existing Opportunities. This lack of predictability makes it difficult to locate a specific Opportunity even when I know it exists.  Sandra Yeaman
 
 
