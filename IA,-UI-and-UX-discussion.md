@@ -31,4 +31,7 @@ We need to be able to link ops to projects within op creation, and on the projec
 
 + Question: is the image inclusion on a card delivering value and distinguishing enough detail of an opportunity for users to quickly discern whether its aligned with their interest?
 
+# Opportunity Madlibs UX
+I find it awkward that the description of the opportunity is the last item added through the madlib. I expected it to be the field immediately after the title. Sandra Yeaman
+
 
