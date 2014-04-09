@@ -39,4 +39,5 @@ We need to be able to link ops to projects within op creation, and on the projec
 # Order of Opportunities on the Project page
 (April 9, 2014) While the order the Opportunities appear on the page that list all Opportunities is controlled by which was last modified, I cannot figure out how the order of the Opportunities is determined on the Project page. It isn't chronological or reverse chronological. Some appear in reverse chronological order. Some appear in chronological order, but occasionally one is dropped into the middle of existing Opportunities. This lack of predictability makes it difficult to locate a specific Opportunity even when I know it exists.  Sandra Yeaman
 
-
+# Skills - Required vs Not-Required
+(April 9, 2014) There may be times when it is useful to list one or more skills as Required for an Opportunity, and additional skills as Not-Required or Desired. The madlibs only allow one designation for all skills. Sandra Yeaman
