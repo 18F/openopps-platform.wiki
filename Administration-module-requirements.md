@@ -25,9 +25,12 @@ Metrics
 * Determine how many projects / ops completed vs incomplete
 * User-definable timeframe for filtering results 
 
-See also the page on CrowdWork [metrics, analytics and user surveys](https://github.com/USStateDept/midas-crowdwork/wiki/Metrics,-Analytics-and-User-surveys)
+
 ***
 
 **Stretch concepts**
 
 +Piwik integration
+
+***
+See also the page on CrowdWork [metrics, analytics and user surveys](https://github.com/USStateDept/midas-crowdwork/wiki/Metrics,-Analytics-and-User-surveys)
