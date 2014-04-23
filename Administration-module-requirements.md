@@ -9,11 +9,9 @@ User Management
 * Only suspend/delete needed for state; low priority
 * Reset a user’s password
 
-Admin management
-+Make user an admin (or remove admin privileges)
+Admin management: Make user an admin (or remove admin privileges)
 
-Tag management
-+Add/merge/delete tags
+Tag management: Add/merge/delete tags
 
 Project/op management
 * Close/delete projects & tasks
