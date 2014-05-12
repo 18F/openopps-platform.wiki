@@ -35,6 +35,7 @@ How to use this wiki:
 - [High Level QA Plan] (wiki/High Level QA Plan)
 - [Styleguide] (wiki/Styleguide)
 - [Email Templates] (wiki/Email Templates)
+- [Dashboard] (wiki/Dashboard)
 
 ### Training
 - [What is Midas? ](https://github.com/Innovation-Toolkit/midas/wiki/What-is-Midas%3F) 
