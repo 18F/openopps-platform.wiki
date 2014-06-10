@@ -15,4 +15,8 @@ Some comments/questions:
 
 Net takeaway, this second design looks inconsistent with the UX of the existing site. 
 
-
+Features that would be useful for the dashboard:
+* Listing of projects and opportunities the user is working on and has volunteered for.
+* Update on comments on the user's projects/opportunities
+* Activity feeds on projects/ ops
+* Marketing module with recommendations on projects/ops that match the users tags, or are similar to other projects they've worked on
