@@ -1,11 +1,11 @@
 A second draft of e-mail templates(4/5) for the following:
 
-* Project: Notify owner when someone posts a comment or reply
-* Project: Notify the parent of a comment when someone posts a reply (e.g., Joe replied to Matt, Matt gets notified)
-* Task: Notify owner when someone posts a comment or reply
-* Task: Notify the parent of a comment when someone posts a reply (e.g., Joe replied to Matt, Matt gets notified)
-* Task: Notify the owner when a user volunteers for the task
-*  For a user generated notification when they click on the ‘email’ button.
+1. Project: Notify owner when someone posts a comment or reply
+1. Project: Notify the parent of a comment when someone posts a reply (e.g., Joe replied to Matt, Matt gets notified)
+1. Task: Notify owner when someone posts a comment or reply
+1. Task: Notify the parent of a comment when someone posts a reply (e.g., Joe replied to Matt, Matt gets notified)
+1. Task: Notify the owner when a user volunteers for the task
+1.  User generated notification when they click on the ‘email’ button.
 
 ![calltoactiontemplates 2](https://cloud.githubusercontent.com/assets/5484339/2627884/b207d7fa-be16-11e3-9e61-09cfc1e1820d.png)
 _________________________________________________________
