@@ -1,4 +1,4 @@
-This wiki is for Midas specific items. Any information germane to a specific instance of Midas, (eg [CrowdWork](https://github.com/USStateDept/midas-crowdwork/wiki)),  should go in that instance's wiki.
+This wiki is for Midas specific items. Any information germane to a specific instance of Midas, (eg [CrowdWork](https://github.com/USStateDept/midas-crowdwork/wiki), [OpenOpportunities](https://github.com/18F/midas-open-opportunities) or FairTrade),  should go in that instance's wiki.
 
 How to use this wiki:  
 - Please create a page for new documents and reference them on this contents page  
