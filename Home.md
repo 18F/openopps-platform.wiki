@@ -18,6 +18,7 @@ How to use this wiki:
 
 ### Development Resources
 
+- [[JavaScript Libraries]]
 - [Backbone Best Practices (Specific to Midas)](wiki/Backbone-Best-Practices)
 - [Modal Component Usage](wiki/Modal-Component)
 - [Models and Collections](wiki/Models-&-Collections)
