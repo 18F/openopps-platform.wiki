@@ -5,4 +5,7 @@ On Both Client & Server
 * [RequireJS](http://requirejs.org/)
 
 Client-side only
+* [BackboneJS](http://backbonejs.org/)
+
+Server-side only
 * [SailsJS](http://sailsjs.org/)
