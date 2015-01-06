@@ -3,6 +3,8 @@ This assumes devel is a tracking branch of origin/devel
 ## 1. udpate version number
 ```
 git checkout devel
+git fetch origin
+git merge origin/devel
 vi package.json
 git add .
 git commit -m "increment version to 0.X"
