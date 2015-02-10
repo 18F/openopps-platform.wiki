@@ -9,7 +9,7 @@ git merge origin/devel
 ./tools/postgres/cleandb.sh
 make init
 make demo
-make test-browser
+make test
 ```
 all should pass
 
