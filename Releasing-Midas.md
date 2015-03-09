@@ -13,6 +13,11 @@ make test
 ```
 all should pass
 
+review commits, prepare release notes
+```
+git log `git describe --abbrev=0`..HEAD --format=%B > notes.txt
+```
+
 ## 2. udpate version number
 ```
 git checkout devel
