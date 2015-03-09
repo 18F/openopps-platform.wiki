@@ -15,7 +15,7 @@ all should pass
 
 review commits, prepare release notes
 ```
-git log `git describe --abbrev=0`..HEAD --format=%B > notes.txt
+echo "since `git describe --abbrev=0`";git log `git describe --abbrev=0`..HEAD --format=%B > notes.text
 ```
 
 ## 2. udpate version number
