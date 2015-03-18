@@ -47,3 +47,5 @@ How to use this wiki:
 ### Administration module
 - [Administration module requirements](wiki/Administration-module-requirements)
 
+### Optimizations
+- [Optimizations](wiki/Possible-Optimizations)
