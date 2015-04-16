@@ -6,6 +6,7 @@ README should show green for continuous integration tests
 git checkout devel
 git pull origin devel
 ./tools/postgres/cleandb.sh
+npm update
 npm run migrate
 npm run init
 npm run demo
