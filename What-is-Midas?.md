@@ -12,12 +12,6 @@ Maybe you seek a specific expertise, such as that related to 508 compliance or s
 But it’s called Midas for a reason, if you post Opportunities for others, you should also consider completing those posted by others. Have a slow Thursday afternoon? Search for Opportunities that can be completed in an hour. Looking to expand your horizons and have the bandwidth to take on a longer-term effort? Find Opportunities that are more complex or nuanced in nature. Or find a Project that interests you and follow along.
 
 
-### Why is it in “Beta”?
-
-We released this tool early as an unfinished product (“beta”) intentionally. We think there’s a need for a platform like this, but frankly we’re not sure exactly how (and even if) this will work.   For example, we note overlaps with Yammer and other collaboration tools. 
-
-We didn’t want to put forth too many resources for a final product only to find that it’s not very useful to staff.  We’re looking for Beta testers. Please reach out to [Contact info] if you’re interested in helping explore this area.
-
 
 ### What kinds of Opportunities can I post or find on the site?
 
