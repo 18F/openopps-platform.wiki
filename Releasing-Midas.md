@@ -4,12 +4,12 @@ This assumes devel is a tracking branch of origin/devel
 README should show green for continuous integration tests
 ```
 git checkout devel
-git fetch origin
-git merge origin/devel
+git pull origin devel
 ./tools/postgres/cleandb.sh
-make init
-make demo
-make test
+npm run migrate
+npm run init
+npm run demo
+npm test
 ```
 all should pass
 
@@ -18,7 +18,7 @@ review commits, prepare release notes
 echo "since `git describe --abbrev=0`";git log `git describe --abbrev=0`..HEAD --format=%B > notes.text
 ```
 
-## 2. udpate version number
+## 2. update version number
 ```
 git checkout devel
 vi package.json
@@ -36,3 +36,6 @@ git merge devel
 git tag -a 0.0.X
 git push origin master --tags
 ```
+
+## 5. Add formatted text release notes
+Do this through [GitHub releases](https://github.com/18F/midas/releases). Use [github-changelog-generator](https://github.com/skywinder/github-changelog-generator) to help prepare.
