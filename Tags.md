@@ -114,3 +114,21 @@ and the result will be:
 ```
 
 where `98` is the `userId` of the currently logged in user.
+
+### Storage in the Database
+
+It helps to see how this is stored in the database. One way to do so is with the ```psql``` command line tool. Remember that PostgreSQL by default converts column names to lower case, which doesn't play well with the Midas schema, so put column names in quotes.
+
+```
+select type, name from tag, tagentity 
+where tag."tagId" = tagentity.id 
+and tag."userId" = 6 
+and tag."deletedAt" is null;
+
+   type   |          name
+----------+------------------------
+ skill    | Finance
+ skill    | Accounting
+ location | Menlo Park, California
+ agency   | OSTP
+```
