@@ -2,6 +2,7 @@ JavaScript Libraries Used by Midas
 
 On Both Client & Server
 * [Async](https://github.com/caolan/async) (see nice [intro tutorial](http://justinklemm.com/node-js-async-tutorial/))
+* [Underscore](http://underscorejs.org/)
 * [RequireJS](http://requirejs.org/)
 
 Client-side only
