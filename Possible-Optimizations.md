@@ -6,11 +6,11 @@ As these tasks become actionable, they should be cut into issues.
 
 Currently Midas has a few redundant dependancies. Consolidating these will make set up easier and give us a chance to improve cross-platform support.
 
-- `make`, `gulp`, and `npm` can all build the project. `gulp` is required by Sails, so lets move the `make` commands over to `npm` scripts. [in progress: #647]
-- Require.js is slow in development since it requests each file separately. Using Browserify would simplify the build process, speed up development, and give us the chance to compile templates
+- ~~`make`, `grunt`, and `npm` can all build the project. `grunt` is required by Sails, so lets move the `make` commands over to `npm` scripts. [in progress: #647]~~
+- ~~Require.js is slow in development since it requests each file separately. Using Browserify would simplify the build process, speed up development, and give us the chance to compile templates~~
 
 ## File management
-- file uploads are uploaded to the database. It would be more efficient to upload these to a file directory or S3 for AWS deployments. There's also a bug where file data blogs gets converted to JSON and gets really large when `migrate: alter` is set
+- ~~file uploads are uploaded to the database. It would be more efficient to upload these to a file directory or S3 for AWS deployments. There's also a bug where file data blogs gets converted to JSON and gets really large when `migrate: alter` is set~~
 
 ## Themes
 - We could standardize the theme process to make more repeatable
@@ -20,7 +20,7 @@ Currently Midas has a few redundant dependancies. Consolidating these will make 
 - The notifications system is robust but overbuilt for where Midas has gone. Setting up notifications should be as simple as possible and we can make assumptions about a range of triggers and templates
 
 ## Tags
-- Tags apply to users, tasks, and projects. They're split into two models: `TagEntities`, which are unique tags, and `Tags`, which are the relationship of a TagEntity to another model. Looking up a user or task can set off a chain of tens, even hundreds of lookups against the `TagEntity` table. This could be simplified by using associations between tags and other models
+- ~~Tags apply to users, tasks, and projects. They're split into two models: `TagEntities`, which are unique tags, and `Tags`, which are the relationship of a TagEntity to another model. Looking up a user or task can set off a chain of tens, even hundreds of lookups against the `TagEntity` table. This could be simplified by using associations between tags and other models~~
 
 ## Authentication
 - The implementation of Passport for authentication could be simplified to take advantage of model associations
