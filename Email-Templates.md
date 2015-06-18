@@ -7,8 +7,6 @@ E-mail templates may be configured for the following notifications (as of 6/2):
    * user profile page (*contactUserAboutProfile*)
    * project page (*contactUserAboutProject)
    * task page (*contactUserAboutTask*)
-1. **unused??** Notify the "parent" of a comment when someone posts a reply 
-   (e.g., Joe replied to Matt, Matt gets notified) (*commentParentReply*)
 
 ## task do-er emails
 1. Thanks for your interest (when someone signs up for a task: *taskVolunteerAdded*)
