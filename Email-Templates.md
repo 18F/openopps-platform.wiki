@@ -20,7 +20,7 @@ E-mail templates may be configured for the following notifications (as of 6/2):
 ## task creator
 1. Task Created (when someone creates a task *taskCreated*)
 1. Notify Project or Task Owner when someone posts a comment or reply in the discussion (*commentOwnerReply*)
-1. Notify the owner when a user volunteers for the task (*taskVolunteerAddedOwnerReply*)
+1. Notify the owner when a user volunteers for the task (~~taskVolunteerAddedOwnerReply~~ *CCed on taskVolunteerAdded*)
 
 The templates may be found in the source code at [assets/email/templates](https://github.com/18F/midas/tree/devel/assets/email/templates)
 
