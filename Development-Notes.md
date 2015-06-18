@@ -1,5 +1,3 @@
-# Getting started with Midas notes, notes from one newbie to another
-
 Getting started on a project as big as Midas is challenging because of all the app specific concepts one must learn and trace as they work their way through the application. As we continue to work on the project, these tasks get easier and easier. But in the beginning it can mean the difference between enthusiasm for a project or not being involved.
 
 These are some notes compiled as new people join the project. So right after you say "woah, the surface area of this app is bigger than I thought" take a breath and read on.
