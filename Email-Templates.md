@@ -1,4 +1,4 @@
-E-mail templates may be configured for the following notifications (as of 6/2):
+E-mail templates may be configured for the following notifications:
 
 ## general
 1. Welcome email (when someone creates an account: *welcomeUser*)
@@ -18,7 +18,8 @@ E-mail templates may be configured for the following notifications (as of 6/2):
 ## task creator
 1. Task Created (when someone creates a task *taskCreated*)
 1. Notify Project or Task Owner when someone posts a comment or reply in the discussion (*commentOwnerReply*)
-1. Notify the owner when a user volunteers for the task (~~taskVolunteerAddedOwnerReply~~ *CCed on taskVolunteerAdded*)
+1. Notify the owner when a user volunteers for the task (*CCed on taskVolunteerAdded*)
+1. Notify the owner when a volunteer is removed from a task (*CCed on taskVolunteerRemoved*)
 
 The templates may be found in the source code at [assets/email/templates](https://github.com/18F/midas/tree/devel/assets/email/templates)
 
