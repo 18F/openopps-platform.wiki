@@ -4,7 +4,7 @@ Requestor: a user who posts an opportunity
 
 Opportunity: a task that a requestor needs volunteers to work on
 
-Volunteer: a user who performs work on an opportunity
+Participant~~Volunteer~~: a user who performs work on an opportunity
 
 Project: a workspace for coordinating work on multiple related opportunities
 
