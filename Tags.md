@@ -1,6 +1,6 @@
 Much of the midas platform is organized around tags.  Tags can be used to store data that is not freeform, and may be used to facet data objects within the application.  For example, tags used for location can be used to query all people by a specific location, or tags used for skills can query projects that require a certain skill.
 
-Tags are designed to be very flexible.  They are (mostly) managed by the frontend backbone applications.  The backend sailsjs application simply treats tags as `(id, type, name)` tuples and does not apply any special validation to them.
+Tags are designed to be very flexible.  They are (mostly) managed by the frontend backbone applications.  
 
 # Tag Models
 
