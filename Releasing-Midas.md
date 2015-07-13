@@ -40,3 +40,7 @@ git push origin master --tags
 
 ## 5. Add formatted text release notes
 Do this through [GitHub releases](https://github.com/18F/midas/releases). Use [github-changelog-generator](https://github.com/skywinder/github-changelog-generator) to help prepare.
+
+## Note: Do theme files need to be changed?
+
+Are there any files in the new release that would be overridden by files in themes, such as github.com/18F/midas-open-opportunities? If so, copy the changes to the files in the theme repository.
