@@ -43,4 +43,4 @@ Do this through [GitHub releases](https://github.com/18F/midas/releases). Use [g
 
 ## Note: Do theme files need to be changed?
 
-Are there any files in the new release that would be overridden by files in themes, such as github.com/18F/midas-open-opportunities? If so, copy the changes to the files in the theme repository.
+Are there any files in the new release that would be overridden by files in themes, such as https://github.com/18F/midas-open-opportunities? If so, copy the changes to the files in the theme repository.
