@@ -1,15 +1,12 @@
-FY15 Q3-Q4 Goals and Measures
-
+##FY15 Q3-Q4 Goals and Measures
 created: 4/29/2015
-
 last updated: July 1, 2015
 
-## Approach
+### Approach
 
 Work iteratively in 1-2 week sprints, where at the beginning of each iteration we evaluate our metrics, and adjust priorities based on the data and qualitative feedback.
 
 Decision process:
-
 - Each sprint should validate the work scheduled against metrics, as well as a qualitative assessment of progress toward the big goals. 
 - Retrospective to look at what works and lessons learned during or after each sprint.  
 - Gwynne to participate in design ideation sessions and reviews in addition to regular meetings (initially at the end of each sprint, potentially moving to monthly after clear communication patterns are established). 
@@ -20,7 +17,6 @@ Decision process:
 We will use a [single set of issues](https://github.com/18F/midas/issues), specifying tags as needed instead of two github repositories (moving tasks over as needed).
 
 ## Team
-
 - David Cole 
 - Gail Swanson 
 - Jeremia Kimelman 
@@ -38,16 +34,12 @@ We will use a [single set of issues](https://github.com/18F/midas/issues), speci
   
 
 ## Overview
-
 1. Scale our operation with the goal of reaching 30% of our target market in the next few years (Reduce rote tasks that can be done with software) 
 2. Increase the number of engaged users (task creators and task takers) 
 3. Improve the overall findability of participants 
 4. Ensure that as we scale the users, we still deliver a high quality program 
   
-  
-
-Design Refresh
-
+###Design Refresh
 1. Opportunity Creation Prompts (link task creation toolkit 
 2. Requirement for registering: Agency 
 3. Prompt to fill-in profile data  (either after signup or a meter) 
@@ -55,58 +47,38 @@ Design Refresh
 5. Profile Page 
     1. Look at overall design / usability 
     2. Badges for completed tasks 
-
 6. Wall of Fame 
 7. Improve the overall findability of participants 
     1. Use Cases: 
         1. managers to know the skills of their people (for task assignment or to answer a question or to inform hiring or training) 
         2. to connect with people who have certain skills &/or interests (to do tasks, to build a community of practice, networking for the purpose of professional development) 
-
     2. Needs design: likely to include click on tags and some kind of search 
 
-  
-
-Technical infrastructure
-
+###Technical infrastructure
 1. ATO 
 2. Authentication as a Federal Employee 
   
-
-Admin support
-
+###Admin support
 1. Admin Dashboard 
     1. Task and User activity doesn’t need to be tracked manually by Lisa 
     2. Includes historical tasks and users (users will get badges for old work) 
 
-  
-  
-  
-
 ## Goals
-
 1. Scale our operation with the goal of reaching 30% of our target market in the next few years (Reduce rote tasks that can be done with software) 
+1. Outcome: The enhanced platform will increase participation in the program and advance the innovators network. 
+  * **Metric:** # of active participants increases (active participants = task creators + people who have signed up for tasks)
 
-1. Outcome: The enhanced  platform will increase participation in the program and advance the innovators network. 
-
-Metric: # of active participants increases (active participants = task creators + people who have signed up for tasks)
-
-Supporting metrics:
-
+###Supporting metrics:
 - # of new agencies (per quarter) 
-
 - # of new subscribers (per month) 
-
 1. Outcome: Staff time spent per active user decreases 
-
 - Track my time on managing & tracking task creation & execution. 
 - This will be measured by an increase in users being able to be supported by Lisa as the only program staff person. 
-  
 
 - As an admin I should be able to download the following data: 
     - people (full list including agency, title, name, email, etc.) 
     - tasks (full list including task state, name, task creator, agency creator) 
     - task-sign-ups [person / task / action / time] -- when people signed up 
-
 - As an admin, the metrics on dashboard should allow for quick review of progress on goals in this document (including over time by month, quarter, year). 
 - As the admin I need to be able to see 
     - Task by state (Archived, Assigned, Completed, Open, Draft) -- # and percent 
@@ -115,7 +87,6 @@ Supporting metrics:
     - Number of task takers from a given agency.  
     - Historical metrics by quarter (import historical task/user data) 
     - Note: Not included in Open Opps Midas Dashboard: survey results (Survey Monkey) & newsletter click through (Govdelivery) 
-
 - As an admin I want to restrict registration to federal government domains (using [data.gov catalog](https://github.com/18F/midas-open-opportunities/issues/46)) 
 - As an admin I want notifications in the platform to task creator and participants to reduce communication tasks 
     - When a deadline is past, send a reminder  
