@@ -11,7 +11,7 @@ See our [[planning process]] for how we create and modify this roadmap.  This is
   
 
 ## Overview
-1. Scale our operation with the goal of reaching 30% of our [[target market]] in the next few years (Reduce rote tasks that can be done with software) 
+1. Scale our operation with the goal of reaching 30% of our [[target audience]] in the next few years (Reduce rote tasks that can be done with software) 
 2. Increase the number of engaged users (task creators and task takers) 
 3. Improve the overall findability of participants 
 4. Ensure that as we scale the users, we still deliver a high quality program 
