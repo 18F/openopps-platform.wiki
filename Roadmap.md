@@ -24,7 +24,7 @@ See our [[planning process]] for how we create and modify this roadmap.  This is
 5. Profile Page 
     1. Look at overall design / usability 
     2. Badges for completed tasks 
-6. Wall of Fame https://github.com/18F/midas/issues/871
+6. Wall of Fame [#871](https://github.com/18F/midas/issues/871)
 7. Improve the overall findability of participants 
     1. Use Cases: 
         1. managers to know the skills of their people (for task assignment or to answer a question or to inform hiring or training) 
