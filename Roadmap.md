@@ -17,15 +17,14 @@ See our [[planning process]] for how we create and modify this roadmap.  This is
 4. Ensure that as we scale the users, we still deliver a high quality program 
   
 ###Design Refresh
-1. Opportunity Creation Prompts (link task creation toolkit 
-2. Requirement for registering: Agency 
-3. Prompt to fill-in profile data  (either after signup or a meter) 
-4. Opportunity Details page 
+1. Opportunity Creation Prompts (including link to task creation toolkit) [#318](https://github.com/18F/midas/issues/318)
+2. Requirement for registering: Agency & Location [#700](https://github.com/18F/midas/issues/700)
+6. Wall of Fame [#871](https://github.com/18F/midas/issues/871)
+4. Opportunity Details page
 5. Profile Page 
     1. Look at overall design / usability 
     2. Badges for completed tasks 
-6. Wall of Fame [#871](https://github.com/18F/midas/issues/871)
-7. Improve the overall findability of participants 
+7. Improve the overall findability of participants [#863: make tags clickable](https://github.com/18F/midas/issues/863)
     1. Use Cases: 
         1. managers to know the skills of their people (for task assignment or to answer a question or to inform hiring or training) 
         2. to connect with people who have certain skills &/or interests (to do tasks, to build a community of practice, networking for the purpose of professional development) 
@@ -33,11 +32,12 @@ See our [[planning process]] for how we create and modify this roadmap.  This is
 
 ###Technical infrastructure
 1. ATO 
-2. Authentication as a Federal Employee 
+2. Require specific domains when registering (we want federal employees to use their work email addresses)
+3. Consider future MyUSA only for Open Opps
   
 ###Admin support
 1. Admin Dashboard 
-    1. Task and User activity doesn’t need to be tracked manually by Lisa 
+    1. Task and User activity doesn’t need to be tracked manually by Lisa [#895](https://github.com/18F/midas/issues/895)
     2. Includes historical tasks and users (users will get badges for old work) 
 
 ## Goals
@@ -163,7 +163,7 @@ Metric: Participant satisfaction remains high
 ## Deferred
 
   
-
+- Provide some kind of indicator of an incomplete profile (75% complete! or something to remind people to add bio and photo)
 - Prompt people 1 month after they’ve joined or some time interval after last activity to fill out profiles, maybe send them a list of profiles as examples (which might be people they might like to meet -- near their location or in same agency or different agency or just random people who recently filled out their profiles 
 - As a user, I would like to connect my LinkedIn (this would connect my skills) 
 - As a task creator I should easily be able to share the task with others using the share button (without special browser configuration).  
