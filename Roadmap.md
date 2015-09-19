@@ -49,7 +49,6 @@ See our [[planning process]] for how we create and modify this roadmap.  This is
 - # of new agencies (per quarter) 
 - # of new subscribers (per month) 
 1. Outcome: Staff time spent per active user decreases 
-- Track my time on managing & tracking task creation & execution. 
 - This will be measured by an increase in users being able to be supported by Lisa as the only program staff person. 
 
 - As an admin I should be able to download the following data: 
