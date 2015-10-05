@@ -11,13 +11,7 @@ Here are some recommendations for a new community deploying the platform:
 
 ## Technical Details
 
-* recommend turning off "Workgroups" (which under the hood is called "project") in `assets/js/backbone/config/ui.json`
-
-```
-"project": {
-    "show": false
-  }
-```
+* recommend turning off "Workgroups" (which under the hood is called "project") see https://github.com/18F/midas/blob/devel/CONFIG.md#customizing-ui
 
 * turn off LinkedIn (they changed their ToS and don't support our usecase anymore)
 
