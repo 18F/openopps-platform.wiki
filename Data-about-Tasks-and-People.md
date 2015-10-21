@@ -4,9 +4,10 @@ Problems we need to solve - Oct 21, 2015
 - several managers would like insights into skills of their teams and are willing to have someone do data entry or require every person on their team to do so
 - program managers would like insights about what kind of tasks the community wants to focus evangelism efforts to task creators
 
+## Use Cases
 Use cases for tags and related features
 
-## Tasks 
+### Tasks 
 Opportunity Mentoring (editorial help with reviewing and editing tasks) -- for people who are creating a task, they might tag it GSA, 18F or Writing and that could notify someone who would have the power to edit and/or give feedback and publish.
 Findability
 - other tasks like this
@@ -16,7 +17,7 @@ Findability
 - by agency -- maybe I would like to work at the agency in the future (or used to work there) or just am interested (like NPS) or feel that it is prestigious (like White House)
 - I want to be able to share a set of tasks at a specific URL, like all GSA full-time details or all 18F tasks or Maker Faire opportunities
 
-## Profile 
+### Profile 
 in the future perhaps opportunities will find me, someday when we have lots of new opportunities every week, maybe there would be a personalized newsletter, in the near term, maybe people can search for people who might be good for their opportunity and send them a note.  Also people might want to find an expert to learn from or someone learning the same thing to learn with.
 - what skills can I share
 - what skills do I want to develop
