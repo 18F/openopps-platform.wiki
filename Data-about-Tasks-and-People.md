@@ -1,3 +1,9 @@
+Problems we need to solve - Oct 21, 2015
+- duplicate tags
+- when people create tasks they aren't sure what tags to add (this could be addressed socially with the Opportunity Mentor adding tags)
+- several managers would like insights into skills of their teams and are willing to have someone do data entry or require every person on their team to do so
+- program managers would like insights about what kind of tasks the community wants to focus evangelism efforts to task creators
+
 Use cases for tags and related features
 
 ## Tasks 
