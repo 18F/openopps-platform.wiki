@@ -8,8 +8,12 @@ Problems we need to solve - Oct 21, 2015
 Use cases for tags and related features
 
 ### Tasks 
-Opportunity Mentoring (editorial help with reviewing and editing tasks) -- for people who are creating a task, they might tag it GSA, 18F or Writing and that could notify someone who would have the power to edit and/or give feedback and publish.
-Findability
+
+####Opportunity Mentoring 
+We have found that inexperienced task creators need editorial help with reviewing and editing tasks.  The description of the opportunity has a dramatic effect on whether a task is picked up and whether participants complete tasks.
+- For people who are creating a task, they might tag it GSA, 18F or Writing and that could notify someone who would have the power to edit and/or give feedback and publish.
+
+#### Findability
 - other tasks like this
 - what skills will I develop by working on this? (e.g. JavaScript, Writing, Editing, Graphic Design)
 - what topic/subject matter, since that might cause me to pick one opportunity over another?  (e.g. a writing task might be about education or finance or acquisitions)
