@@ -21,9 +21,12 @@ We have found that inexperienced task creators need editorial help with reviewin
 - by task creator -- maybe I admire this person or believe their task will be interesting because of their role
 - by agency -- maybe I would like to work at the agency in the future (or used to work there) or just am interested (like NPS) or feel that it is prestigious (like White House)
 - I want to be able to share a set of tasks at a specific URL, like all GSA full-time details or all 18F tasks or Maker Faire opportunities
+- Navigation and wayfinding. What category am I looking at? Does the site use categorization or how do I understand what I'm looking at and what is the paradigm in the site for finding what I need?
+- Navigating lists and paring them down into what is relevant at that moment for that user
 
 ### Profile 
 in the future perhaps opportunities will find me, someday when we have lots of new opportunities every week, maybe there would be a personalized newsletter, in the near term, maybe people can search for people who might be good for their opportunity and send them a note.  Also people might want to find an expert to learn from or someone learning the same thing to learn with.
 - what skills can I share
 - what skills do I want to develop
 - what am I interested in?  (such as Education, Architecture, Environment, Climate Change)
+- who can help me get to where I want to be or accomplish my goal
