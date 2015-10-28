@@ -1,13 +1,15 @@
+See our [[planning process]] for how we create and modify this roadmap.  This is a collective responsibility by our [[team]].
+
 ##FY15 Q3-Q4 Goals and Measures
 created: 4/29/2015
 last updated: July 1, 2015
 
-See our [[planning process]] for how we create and modify this roadmap.  This is a collective responsibility by our [[team]].
-
 ## High level goals
 
-- 1000 users by end of Sept 2015! 
-- increased activity, enthusiasm, evangelists within US federal agencies 
+- 1000 users by end of Sept 2015 (reached 922 by end of Sept, met goal by mid-Oct)
+- increased activity, enthusiasm, evangelists within US federal agencies
+  - USDA Pilot 
+  - [GovConnect](https://pages.18f.gov/govconnect/) recommends Open Opportunities for new programs 
   
 
 ## Overview
