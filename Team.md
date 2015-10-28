@@ -1,5 +1,6 @@
 - David Cole 
-- Gail Swanson 
+- Gail Swanson
+- Victor Zapanta 
 - Jeremia Kimelman 
 - Sarah Allen 
 - Lisa Nelson 
