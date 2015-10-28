@@ -1,10 +1,11 @@
-- David Cole 
-- Gail Swanson
-- Victor Zapanta 
-- Jeremia Kimelman 
-- Sarah Allen 
-- Lisa Nelson 
+Core team
+  - David Cole 
+  - Gail Swanson
+  - Victor Zapanta 
+  - Jeremia Kimelman 
+  - Sarah Allen 
+  - Lisa Nelson 
 - Wider community 
     - open source contributors 
     - Open Opportunities task creators 
-    - OCSIT team - user acceptance testing  
+    - Agency programs  
