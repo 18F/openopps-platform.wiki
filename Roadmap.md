@@ -86,11 +86,11 @@ last updated: Oct, 2015
     - Note: Not included in Open Opps Midas Dashboard: survey results (Survey Monkey) & newsletter click through (Govdelivery) 
 - As an admin I want to restrict registration to federal government domains (using [data.gov catalog](https://github.com/18F/midas-open-opportunities/issues/46)) 
 - As an admin I want notifications in the platform to task creator and participants to reduce communication tasks 
-    - When a deadline is past, send a reminder  
-    - Opportunity Complete Email should include survey prompt 
-    - Opportunity Complete (Email sent once the Opportunity Owner has marked the Opportunity complete) #580 
-    - Update completion notification to have badge info  
-    - When a deadline is approaching, send a reminder 
+    - When a deadline is past, send a reminder (done)
+    - Opportunity Complete Email should 
+    - Opportunity Complete (Email sent once the Opportunity Owner has marked the Opportunity complete) https://github.com/18F/midas/issues/580 include survey prompt (done: https://github.com/18F/midas/issues/818)
+    - Update completion notification to have badge info  (dependent on badges, deferred)
+    - When a deadline is approaching, send a reminder (done)
 
 ### 2. Increase the number of engaged users
 
