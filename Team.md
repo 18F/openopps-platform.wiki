@@ -1,4 +1,4 @@
-Core team
+- Core team
   - David Cole 
   - Gail Swanson
   - Victor Zapanta 
