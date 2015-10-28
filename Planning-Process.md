@@ -1,4 +1,4 @@
-We work iteratively in 1 week sprints, where at the beginning of each iteration we evaluate our metrics, and adjust priorities based on the data and qualitative feedback.
+We work iteratively in 1 week sprints.  Monthly we evaluate our metrics, and adjust priorities based on the data and qualitative feedback.  We aspire to do continuous user research with periodic formative research when we significantly expand into a new area.
 
 Decision process:
 - Each sprint should validate the work scheduled against metrics, as well as a qualitative assessment of progress toward the big goals. 
