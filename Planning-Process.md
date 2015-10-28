@@ -1,5 +1,5 @@
 
-OpenOpps (Midas) is open source software which powers the Open Opportunities program.  It is availble as software-as-a-service for agencies which wish to run their own programs.  Agencies may run programs on Open Opportunties with no fees; however, additional features are available for agencies that can allocate budget for the platform.
+OpenOpps (Midas) is open source software which powers the federal government Open Opportunities program.  It is availble as software-as-a-service for agencies which wish to run their own programs.  Agencies may run programs on Open Opportunties with no fees; however, additional features are available for agencies that can allocate budget for the platform.
 
 We work iteratively in 1 week sprints.  Monthly we evaluate our metrics, and adjust priorities based on the data and qualitative feedback.  We aspire to do continuous user research with periodic formative research when we significantly expand into a new area.
 
