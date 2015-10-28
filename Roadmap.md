@@ -35,6 +35,8 @@ last updated: Oct, 2015
 2. Increase the number of engaged users (task creators and task takers) 
 3. Improve the overall findability of participants 
 4. Ensure that as we scale the users, we still deliver a high quality program 
+   * we check quality with participant survey (goal to keep metrics above 85%)
+   * FY15: 100% would do it again, 97% would recommend to a friend or colleague 
   
 ###Design Refresh
 1. Opportunity Creation Prompts (including link to task creation toolkit) [#318](https://github.com/18F/midas/issues/318)
