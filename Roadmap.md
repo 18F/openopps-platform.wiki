@@ -39,26 +39,25 @@ last updated: Oct, 2015
 ###Design Refresh
 1. Opportunity Creation Prompts (including link to task creation toolkit) [#318](https://github.com/18F/midas/issues/318)
 2. Requirement for registering: Agency & Location [#700](https://github.com/18F/midas/issues/700)
-6. Wall of Fame [#871](https://github.com/18F/midas/issues/871)
-4. Opportunity Details page
+6. Wall of Fame [#871](https://github.com/18F/midas/issues/871) -> Logged in homepage or personal dashboard
+4. Opportunity Details page (deferred)
 5. Profile Page 
-    1. Look at overall design / usability 
-    2. Badges for completed tasks 
+    1. Look at overall design / usability (deferred)
+    2. Badges for completed tasks (in progress FY16Q1)
 7. Improve the overall findability of participants [#863: make tags clickable](https://github.com/18F/midas/issues/863)
     1. Use Cases: 
         1. managers to know the skills of their people (for task assignment or to answer a question or to inform hiring or training) 
         2. to connect with people who have certain skills &/or interests (to do tasks, to build a community of practice, networking for the purpose of professional development) 
-    2. Needs design: likely to include click on tags and some kind of search 
+    2. Click on tags, simplified search by text
 
 ###Technical infrastructure
 1. ATO 
 2. Require specific domains when registering (we want federal employees to use their work email addresses)
-3. Consider future MyUSA only for Open Opps
   
 ###Admin support
 1. Admin Dashboard 
     1. Task and User activity doesn’t need to be tracked manually by Lisa [#895](https://github.com/18F/midas/issues/895)
-    2. Includes historical tasks and users (users will get badges for old work) 
+    2. Includes historical tasks and users (users will get badges for old work) -- in progress
 
 ## Goals
 1. Scale our operation with the goal of reaching 30% of our target market in the next few years (Reduce rote tasks that can be done with software) 
