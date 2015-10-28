@@ -1,11 +1,14 @@
-- Core team
+- Core Team
   - David Cole 
   - Gail Swanson
   - Victor Zapanta 
   - Jeremia Kimelman 
   - Sarah Allen 
   - Lisa Nelson 
+- Agency Program Staff
+  - GSA OHRM: General Services Administration Office of Human Resource Management
+    - Rachel Wright
+    - Wendy Cobb
 - Wider community 
     - open source contributors 
     - Open Opportunities task creators 
-    - Agency programs  
