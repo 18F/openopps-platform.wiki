@@ -1,8 +1,27 @@
 See our [[planning process]] for how we create and modify this roadmap.  This is a collective responsibility by our [[team]].
 
+##FY16 Q1 Goals
+
+1. **Increase # of engaged users**
+   * a way to get someone’s email address or send message (we want to be careful we don’t leave open to a spammer, while retaining low-hassle sign-up)
+2. **Increase breadth of participation**
+   * agency program administrator role
+3. **Streamline path for participants**
+   * “submit for review” process (draft state needs to be different from review), explore opportunity mentor role 
+   * usability improvements, visual design refresh
+4. **Empower program staff to foster community**
+  * agency-specific metrics (first GSA OHRM, potentially adding agencies)
+  * skills inventory (de-dup tags, consider making it so only admins/moderators can create tags, suggest a tag?, admin export needs to include tags)
+  * improved metrics 
+
+
+
+
+
+
 ##FY15 Q3-Q4 Goals and Measures
 created: 4/29/2015
-last updated: July 1, 2015
+last updated: Oct, 2015
 
 ## High level goals
 
@@ -10,7 +29,6 @@ last updated: July 1, 2015
 - increased activity, enthusiasm, evangelists within US federal agencies
   - USDA Pilot 
   - [GovConnect](https://pages.18f.gov/govconnect/) recommends Open Opportunities for new programs 
-  
 
 ## Overview
 1. Scale our operation with the goal of reaching 30% of our [[target audience]] in the next few years (Reduce rote tasks that can be done with software) 
