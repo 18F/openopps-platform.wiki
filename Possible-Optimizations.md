@@ -16,14 +16,14 @@ Currently Midas has a few redundant dependancies. Consolidating these will make 
 - We could standardize the theme process to make more repeatable
 
 ## Emails
-- Midas used to support multiple emails per user. We've moved away from this to using the `username` attribute of a user as email address, but there are still `UserEmail` models and a bunch of code around supporting that. We can remove all of this to speed up user lookups
-- The notifications system is robust but overbuilt for where Midas has gone. Setting up notifications should be as simple as possible and we can make assumptions about a range of triggers and templates
+- ~~Midas used to support multiple emails per user. We've moved away from this to using the `username` attribute of a user as email address, but there are still `UserEmail` models and a bunch of code around supporting that. We can remove all of this to speed up user lookups~~
+- ~~The notifications system is robust but overbuilt for where Midas has gone. Setting up notifications should be as simple as possible and we can make assumptions about a range of triggers and templates~~
 
 ## Tags
 - ~~Tags apply to users, tasks, and projects. They're split into two models: `TagEntities`, which are unique tags, and `Tags`, which are the relationship of a TagEntity to another model. Looking up a user or task can set off a chain of tens, even hundreds of lookups against the `TagEntity` table. This could be simplified by using associations between tags and other models~~
 
 ## Authentication
-- The implementation of Passport for authentication could be simplified to take advantage of model associations
+- ~~The implementation of Passport for authentication could be simplified to take advantage of model associations~~
 
 ## Front-end Application Autonomy
 - Midas is really two distinct applications: a backend Node.js application using the Sails framework to produce a RESTFUL API, and a client-side JavaScript application using Backbone.js to interface with the API. These applications could be separated into separate repositories and hosted separately. Doing so would allow for a more scalable front-end application and allow people to make contributions to the layout and interface without having to build the entire API application.
