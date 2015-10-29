@@ -1,6 +1,6 @@
 ## The Node.js application (API and front-end website)
 
-The hosted Open Opportunities service spans three environments, which are listed in [DEPLOY.md](https://github.com/18F/midas/blob/dev/DEPLOY.md).
+The hosted Open Opportunities application spans three environments, which are listed in [DEPLOY.md](https://github.com/18F/midas/blob/dev/DEPLOY.md).
 
 The main application is hosted in Cloud.gov, 18F's Cloud Foundry environment. The organization and spaces for each environment are also listed in DEPLOY.md along with information about the [configuration variables](https://github.com/18F/midas/blob/dev/DEPLOY.md#cloud-foundry-configuration).
 
