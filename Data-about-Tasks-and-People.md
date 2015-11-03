@@ -1,9 +1,11 @@
 Problems we need to solve - Oct 21, 2015
-- duplicate tags
-- when people create tasks they aren't sure what tags to add (this could be addressed socially with the Opportunity Mentor adding tags)
-- several managers would like insights into skills of their teams and are willing to have someone do data entry or require every person on their team to do so
-- program managers would like insights about what kind of tasks the community wants to focus evangelism efforts to task creators
-- Unclear purpose and utility. The experience needs to include clarity to users about how tags impact their experience
+
+1. several managers would like insights into skills of their teams and are willing to have someone do data entry or require every person on their team to do so
+2. program managers would like insights about what kind of tasks the community wants to focus evangelism efforts to task creators
+3. Unclear purpose and utility. The experience needs to include clarity to users about how tags impact their experience (right now you can click on skills and it triggers a search)
+4. duplicate tags
+5. when people create tasks they aren't sure what tags to add (this could be addressed socially with the Opportunity Mentor adding tags)
+
 
 ## Use Cases
 Use cases for tags and related features
