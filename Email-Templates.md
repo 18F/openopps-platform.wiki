@@ -21,5 +21,6 @@ E-mail templates may be configured for the following notifications:
 1. Notify the owner when a user volunteers for the task (*CCed on taskVolunteerAdded*)
 1. Notify the owner when a volunteer is removed from a task (*CCed on taskVolunteerRemoved*)
 
-The templates may be found in the source code at [assets/email/templates](https://github.com/18F/midas/tree/devel/assets/email/templates)
+For the full the text of the emails, see [api/notifications](https://github.com/18F/openopps-platform/tree/dev/api/notifications).
 
+For developer information on how to add notifications, see [Notifications](https://github.com/18F/openopps-platform/wiki/Notifications)
