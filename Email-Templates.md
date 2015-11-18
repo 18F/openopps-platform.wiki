@@ -23,7 +23,11 @@ For the full the text of the emails, see [api/notifications](https://github.com/
 
 For developer information on how to add notifications, see [Notifications](https://github.com/18F/openopps-platform/wiki/Notifications).
 
-## User Generate Emails
+## User Generated Emails
 Users can generate emails by clicking a "share" button on a project, opportunity or profile.  The text of the email is auto-filled and then the person can edit it.
+
+- [share a task](https://github.com/18F/openopps-platform/blob/dev/assets/js/backbone/apps/tasks/show/templates/task_share_template.txt)
+- [share a user profile](https://github.com/18F/openopps-platform/blob/dev/assets/js/backbone/apps/profiles/show/templates/profile_share_template.txt)
+- [share a project](https://github.com/18F/openopps-platform/blob/dev/assets/js/backbone/apps/project/show/templates/project_share_template.txt)
 
 
