@@ -23,4 +23,4 @@ E-mail templates may be configured for the following notifications:
 
 For the full the text of the emails, see [api/notifications](https://github.com/18F/openopps-platform/tree/dev/api/notifications).
 
-For developer information on how to add notifications, see [Notifications](https://github.com/18F/openopps-platform/wiki/Notifications)
+For developer information on how to add notifications, see [Notifications](https://github.com/18F/openopps-platform/wiki/Notifications).
