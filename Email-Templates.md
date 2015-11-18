@@ -1,25 +1,23 @@
 E-mail templates may be configured for the following notifications:
 
 ## general
-1. Welcome email (when someone creates an account: *welcomeUser*)
-1. Email sent to the user when they request that their password be reset (*userPasswordReset*)
-1. User clicks on the ‘share’ button on 
-   * user profile page (*contactUserAboutProfile*)
-   * project page (*contactUserAboutProject)
-   * task page (*contactUserAboutTask*)
+1. Welcome email (when someone creates an account: *user.create.welcome*)
+1. Email sent to the user when they request that their password be reset (*userpasswordreset.create.token*)
+1. Badge is awarded (*badge.create.owner*) -- could be for task creators or do-ers
 
 ## task do-er emails
-1. Thanks for your interest (when someone signs up for a task: *taskVolunteerAdded*)
-1. Opportunity is yours! (when a task is assigned *taskAssigned*)
-1. Opportunity assigned to someone else (*taskVolunteerRemoved*)
-1. TBD: Work completed: https://github.com/18F/midas/issues/818
-1. TBD: Task duration passed: https://github.com/18F/midas/issues/820
+1. Thanks for your interest (when someone signs up for a task: *volunteer.create.thanks*)
+1. Opportunity is yours! (when a task is assigned *task.update.assigned*)
+1. Opportunity assigned to someone else (*volunteer.destroy.decline*)
+1. Opportunity completed (*task.update.completed*)
+1. Task is due soon (*task.due.soon*)
+1. Task duration passed (*task.due.today*)
 
 ## task creator
-1. Task Created (when someone creates a task *taskCreated*)
-1. Notify Project or Task Owner when someone posts a comment or reply in the discussion (*commentOwnerReply*)
-1. Notify the owner when a user volunteers for the task (*CCed on taskVolunteerAdded*)
-1. Notify the owner when a volunteer is removed from a task (*CCed on taskVolunteerRemoved*)
+1. Task Created (when someone creates a task *task.create.thanks*)
+1. Notify Project or Task Owner when someone posts a comment or reply in the discussion (*comment.create.owner*)
+1. Notify the owner when a user volunteers for the task (*CCed on volunteer.create.thanks*)
+1. Notify the owner when a volunteer is removed from a task (*CCed on volunteer.destroy.decline*)
 
 For the full the text of the emails, see [api/notifications](https://github.com/18F/openopps-platform/tree/dev/api/notifications).
 
