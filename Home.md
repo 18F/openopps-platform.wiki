@@ -9,10 +9,10 @@ instance's wiki.
 
 How to use this wiki:
 - Please create a page for new documents and reference them on this contents page
-- For documents that require discussion/ collaboration, please open a new issue,
+- For documents that require discussion / collaboration, please open a new issue,
 usually with the 'design' label and reference the issue at the top of your wiki page
 - Page creators should update their pages unless they approve others to make changes.
-If you must make additions directly to the wiki doc, comment them out in(())
+If you must make additions directly to the wiki doc, comment them out in (())
 - To add images you need this hack:
   - Open a new issue;
   - Paste the image into the issue;
@@ -22,44 +22,44 @@ If you must make additions directly to the wiki doc, comment them out in(())
 
 ### Application Components and Architecture
 
-- [Tags](wiki/Tags)
-- [Notifications](wiki/Notifications)
+- [Tags](Tags)
+- [Notifications](Notifications)
 
 ### Development Resources
 
-- [JavaScript Libraries](wiki/JavaScript-Libraries)
-- [Backbone Best Practices (Specific to Open Opportunities Platform)](wiki/Backbone-Best-Practices)
-- [Modal Component Usage](wiki/Modal-Component)
-- [Models and Collections](wiki/Models-&-Collections)
+- [JavaScript Libraries](JavaScript-Libraries)
+- [Backbone Best Practices (Specific to Open Opportunities Platform)](Backbone-Best-Practices)
+- [Modal Component Usage](Modal-Component)
+- [Models and Collections](Models-&-Collections)
 
 ### Participating in Open Opportunities Platform Development
 
-- [Glossary](wiki/Glossary)
-- [Logging issues, features, enhancements and user stories](wiki/Logging-issues,-features,-enhancements-and-user-stories)
+- [Glossary](Glossary)
+- [Logging issues, features, enhancements and user stories](Logging-issues,-features,-enhancements-and-user-stories)
 
 ### User Interface / Experience Design:
 
-- [General discussion of new issues](wiki/IA,-UI-and-UX-discussion)
-- [Landing page](wiki/Landing-page)
-- [Notification requirements](wiki/Notification-Business-Requirements)
-- [Opportunity page](wiki/Opportunity-page)
-- [High Level QA Plan](wiki/High-Level-QA-Plan)
-- [Styleguide](wiki/Styleguide)
-- [Email Templates](wiki/Email-Templates)
-- [Dashboard](wiki/Dashboard)
+- [General discussion of new issues](IA,-UI-and-UX-discussion)
+- [Landing page](Landing-page)
+- [Notification requirements](Notification-Business-Requirements)
+- [Opportunity page](Opportunity-page)
+- [High Level QA Plan](High-Level-QA-Plan)
+- [Styleguide](Styleguide)
+- [Email Templates](Email-Templates)
+- [Dashboard](Dashboard)
 
 ### Training
 
-- [What is Open Opportunities Platform?](wiki/What-is-OpenOpportunities-Platform?)
+- [What is Open Opportunities Platform?](What-is-OpenOpportunities-Platform)
 
 ### Policies
 
-- [Sample terms of service](wiki/Terms-of-Service)
+- [Sample terms of service](Terms-of-Service)
 
 ### Administration module
 
-- [Administration module requirements](wiki/Administration-module-requirements)
+- [Administration module requirements](Administration-module-requirements)
 
 ### Optimizations
 
-- [Optimizations](wiki/Possible-Optimizations)
+- [Optimizations](Possible-Optimizations)
