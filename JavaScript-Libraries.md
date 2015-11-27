@@ -1,12 +1,19 @@
-JavaScript Libraries Used by Midas
+# JavaScript Libraries Used by Open Opportunities Platform
 
 On Both Client & Server
-* [Async](https://github.com/caolan/async) (see nice [intro tutorial](http://justinklemm.com/node-js-async-tutorial/))
-* [Underscore](http://underscorejs.org/)
-* [Browersify](http://browserify.org/)
+* [Async][link1] *see nice [intro tutorial][link2]*
+* [Underscore][link3]
+* [Browersify][link4]
 
 Client-side only
-* [BackboneJS](http://backbonejs.org/)
+* [BackboneJS][link5]
 
 Server-side only
-* [SailsJS](http://sailsjs.org/)
+* [SailsJS][link6]
+
+[link1]: https://github.com/caolan/async "Client and server used Async library"
+[link2]: http://justinklemm.com/node-js-async-tutorial/ "Useful tutorial for Async"
+[link3]: http://underscorejs.org/ "Client and server used Underscore library"
+[link4]: http://browserify.org/ "Client and server used Browserify library"
+[link5]: http://backbonejs.org/ "Client side used BackboneJS library"
+[link6]: http://sailsjs.org/ "Server side used SailsJS library"
