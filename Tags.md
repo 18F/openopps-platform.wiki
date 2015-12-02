@@ -1,5 +1,8 @@
-Much of the Open Opportunities platform is organized around tags. Tags can be
-used to store data that is not freeform, and may be used to facet data objects
+Much of the Open Opportunities platform is organized around tags. 
+
+We're currently thinking a lot about how tags should work from a user experience perspective and some wonder if we should [get rid of them completely](https://github.com/18F/openopps-platform/issues/1013).  We've collected related use cases, see [[Data about Tasks and People]]
+
+From a technical perspective, tags can be used to store data that is not freeform, and may be used to facet data objects
 within the application.  For example, tags used for location can be used to query
 all people by a specific location, or tags used for skills can query projects
 that require a certain skill.
