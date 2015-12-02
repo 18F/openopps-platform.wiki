@@ -31,13 +31,6 @@ user learning to figure it out. Is there a better way?
 
 [See issue #107](https://github.com/18f/openopps-platform/issues/107)
 
-## Linking opportunities to projects
-See issue [#80](https://github.com/18f/openopps-platform/issues/80)
-We need to be able to link ops to projects within op creation, and on the project
-and op edit screens.
-
-(April 7, 2014) Incorporated in sprint 11.
-
 ## Visual Design
 
 + Recommend that the color treatment at the Header of a card be minimized (see
