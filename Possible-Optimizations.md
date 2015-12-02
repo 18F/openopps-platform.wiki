@@ -10,7 +10,7 @@ Currently Open Opportunities has a few redundant dependencies. Consolidating the
 will make set up easier and give us a chance to improve cross-platform support.
 
 - ~~`make`, `grunt`, and `npm` can all build the project. `grunt` is required by
-Sails, so lets move the `make` commands over to `npm` scripts. [in progress: #647] ~~
+Sails, so lets move the `make` commands over to `npm` scripts. [in progress: #647]~~
 - ~~Require.js is slow in development since it requests each file separately.
 Using Browserify would simplify the build process, speed up development, and
 give us the chance to compile templates~~
