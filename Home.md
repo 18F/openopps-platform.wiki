@@ -29,7 +29,7 @@ If you must make additions directly to the wiki doc, comment them out in (())
 
 - [JavaScript Libraries](JavaScript-Libraries)
 - [Backbone Best Practices (Specific to Open Opportunities Platform)](Backbone-Best-Practices)
-- [Modal Component Usage](Modal-Component)
+- ~~[Modal Component Usage](Modal-Component)~~
 - [Models and Collections](Models-&-Collections)
 
 ### Participating in Open Opportunities Platform Development
