@@ -47,6 +47,8 @@ last item added through the madlib. I expected it to be the field immediately
 after the title. I have to consider the full description in order to select the
 right options for the rest of the madlibs in any case. Sandra Yeaman
 
+{Dec 2015} We've removed the "madlibs" UI from the opportunity creation workflow, based on a significant number of complaints, observations of user behavior and usability testing.  It is planned to be removed from the view pages as well.
+
 ## Order of Opportunities on the Project page
 (April 9, 2014) While the order the Opportunities appear on the page that list
 all Opportunities is controlled by which was last modified, I cannot figure out
