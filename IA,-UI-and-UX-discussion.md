@@ -54,7 +54,7 @@ last item added through the madlib. I expected it to be the field immediately
 after the title. I have to consider the full description in order to select the
 right options for the rest of the madlibs in any case. Sandra Yeaman
 
-# Order of Opportunities on the Project page
+## Order of Opportunities on the Project page
 (April 9, 2014) While the order the Opportunities appear on the page that list
 all Opportunities is controlled by which was last modified, I cannot figure out
 how the order of the Opportunities is determined on the Project page. It isn't
@@ -63,7 +63,7 @@ Some appear in chronological order, but occasionally one is dropped into the
 middle of existing Opportunities. This lack of predictability makes it difficult
 to locate a specific Opportunity even when I know it exists.  Sandra Yeaman
 
-# Skills - Required vs Not-Required
+## Skills - Required vs Not-Required
 (April 9, 2014) There may be times when it is useful to list one or more skills
 as Required for an Opportunity, and additional skills as Not-Required or Desired.
 The madlibs only allow one designation for all skills. Sandra Yeaman
