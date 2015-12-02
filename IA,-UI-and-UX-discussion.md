@@ -3,8 +3,8 @@ architecture, user interface design and user experience design.
 
 ## Search
 
-See issues [#101](https://github.com/18f/openopps-platform/issues/101) and
-[#78](https://github.com/18f/openopps-platform/issues/78)
+Issues [#101](https://github.com/18f/openopps-platform/issues/101) and
+[#78](https://github.com/18f/openopps-platform/issues/78) are complete.
 
 + Recommend that search integrate a free text search capability. Need UI proposal.
 + Recommend that Search page retains search criteria when using the back button
