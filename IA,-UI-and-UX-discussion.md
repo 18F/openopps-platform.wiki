@@ -6,7 +6,7 @@ architecture, user interface design and user experience design.
 Issues [#101](https://github.com/18f/openopps-platform/issues/101) and
 [#78](https://github.com/18f/openopps-platform/issues/78) are complete.
 
-+ Recommend that search integrate a free text search capability. Need UI proposal.
++ Recommend that search integrate a free text search capability. [#1001](https://github.com/18F/openopps-platform/pull/1001) complete -- it searches all attributes of a task, including title, description, author, and tags, you can apply filters as well
 + Recommend that Search page retains search criteria when using the back button
 on a Detail Page that was accessed from the Search Results. Current behavior =
 resets search. Desired Behavior = retain keywords and result set.
