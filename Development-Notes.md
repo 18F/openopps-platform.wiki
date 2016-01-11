@@ -10,9 +10,9 @@ Clearly there have been a few revisions to OpenOpps because some of the nouns do
 
 When you click either "Working Groups" or "Browse Opportunities" you might notice that the URLs have weird names. "Working Groups" goes to `/projects` and "Browse Opportunities" goes to `/tasks`. Once you dig into the Backbone code, you'll also notice that these old nouns have stuck around. So keep in mind that in the code base:
 
-0. ** project ** means "working group"
-0. ** task ** means "opportunity"
-0. ** volunteer ** means "participant"
+0. **project** means "working group"
+0. **task** means "opportunity"
+0. **volunteer** means "participant"
 
 (`code concept` in **bold**, user facing concept in "quotes")
 
