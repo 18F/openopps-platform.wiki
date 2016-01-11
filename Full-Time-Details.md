@@ -4,5 +4,4 @@ The code checks the agency that the auth’d user has, and then in the db some f
 
 https://github.com/18F/openopps-platform/blob/dev/assets/js/backbone/apps/tasks/new/views/task_form_view.js#L77-L86
 
-the “full time detail” `task-time-required` tag would be restricted to ‘GSA' -- there's no UI for this yet, to set up up for GSA specifically, this script was developed: https://github.com/18F/openopps-platform/blob/dev/tools/postgres/addGSAFullTimeDetail.js
-
+the “full time detail” `task-time-required` tag would be restricted to ‘GSA' -- there's no UI for this yet, to set up up for GSA specifically, [this script](https://github.com/18F/openopps-platform/blob/dev/tools/postgres/addGSAFullTimeDetail.js) was developed
