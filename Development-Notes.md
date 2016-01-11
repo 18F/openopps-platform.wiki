@@ -1,4 +1,4 @@
-Getting started on a project as big as Midas is challenging because of all the app specific concepts one must learn and trace as they work their way through the application. As we continue to work on the project, these tasks get easier and easier. But in the beginning it can mean the difference between enthusiasm for a project or not being involved.
+Getting started on a project as big as OpenOpps (nee Midas) is challenging because of all the app specific concepts one must learn and trace as they work their way through the application. As we continue to work on the project, these tasks get easier and easier. But in the beginning it can mean the difference between enthusiasm for a project or not being involved.
 
 These are some notes compiled as new people join the project. So right after you say "woah, the surface area of this app is bigger than I thought" take a breath and read on.
 
@@ -6,7 +6,7 @@ If you come across gotchas while developing on Midas, share them here.
 
 ## Naming things is hard
 
-Clearly there have been a few revisions to Midas because some of the nouns don't match up. Here is a quick list of the names of various aspects of the app and why they might be confusing
+Clearly there have been a few revisions to OpenOpps because some of the nouns don't match up, even the name of the project has changed!  The original code-name was Midas.   Here is a quick list of the names of various aspects of the app and why they might be confusing
 
 When you click either "Working Groups" or "Browse Opportunities" you might notice that the URLs have weird names. "Working Groups" goes to `/projects` and "Browse Opportunities" goes to `/tasks`. Once you dig into the Backbone code, you'll also notice that these old nouns have stuck around. So keep in mind that in the code base:
 
@@ -17,7 +17,7 @@ When you click either "Working Groups" or "Browse Opportunities" you might notic
 (`code concept` in **bold**, user facing concept in "quotes")
 
 ### Other quirky names that aren't in the code
-Sometimes there are files that are named differently than you might expect. Here's a list of things I found puzzling the first time I came to Midas.
+Sometimes there are files that are named differently than you might expect. Here's a list of things I found puzzling the first time I came to OpenOpps.
 
 0. Backbone models exist in a directory called `entities`.
 
