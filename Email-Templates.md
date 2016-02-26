@@ -18,9 +18,9 @@ E-mail templates may be configured for the following notifications:
 
 ## Task creator
 
-1. Draft Created (when someone creates a task and clicks 'Save as Draft' *task.update.submitted*)
-1. Draft/Task Modified (when someone creates a task and clicks 'Save as Draft' *task.create.draft*)
+1. Draft Created (when someone creates a task and clicks 'Save as Draft' *task.create.draft*)
 1. Task Submitted (when someone clicks 'Submit for Review' *task.create.thanks*)
+1. Draft/Task Modified (when someone modifies a draft or open opportunity *task.update.submitted*)
 1. Task Published (admin changes to "open" state *task.update.opened*)
 1. Notify Project or Task Owner when someone posts a comment or reply in the
 discussion (*comment.create.owner*)
