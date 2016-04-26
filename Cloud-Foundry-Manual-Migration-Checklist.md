@@ -5,10 +5,9 @@
 a while to properly connect, so be patient.
     - Once connected you should be in a shared `tmate` session.
 - [ ] Download the `psql` binaries, using the [Cloud.gov documentation](https://docs.cloud.gov/apps/databases/).
-    - Running this command with download the `psql` binaries: `curl https://s3.amazonaws.com/18f-cf-cli/psql-9.4.4-ubuntu-14.04.tar.gz | tar xvz
-`
-- [ ] Put the downloaded binaries in your $PATH with 
+    - Running this command with download the `psql` binaries and then put them in your path
 ```
+curl https://s3.amazonaws.com/18f-cf-cli/psql-9.4.4-ubuntu-14.04.tar.gz | tar xvz
 PATH="`pwd`/psql/bin:$PATH"
 ```
 - [ ] To dump the database to a `sql` file, type the following command: `pg_dump $DATABASE_URL > ./backup.sql`. This will save the database to your current working directory.
