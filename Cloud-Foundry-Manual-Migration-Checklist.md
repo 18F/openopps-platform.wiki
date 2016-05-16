@@ -10,6 +10,27 @@ a while to properly connect, so be patient.
 curl https://s3.amazonaws.com/18f-cf-cli/psql-9.4.4-ubuntu-14.04.tar.gz | tar xvz
 PATH="`pwd`/psql/bin:$PATH"
 ```
+
+## to download a local copy of the database
 - [ ] To dump the database to a `sql` file, type the following command: `pg_dump $DATABASE_URL > ./backup.sql`. This will save the database to your current working directory.
 - [ ] Connect to the server from your local terminal with the `cf files` command. Make sure you are targeting the `*-ssh` application when use `cf files`. The file path starts from the root of the application user's home directory and every CF instance has your pushed files within an `app` directory. An example for the file created in the previous step would be: `cf files <APP_NAME>-ssh app/backup.sql`
+
+## to sync from production to staging
+
+set $PROD to be the production database credentials 
+
 ```
+cf target -s prod
+export PROD=`cf env openopps | grep "postgres://" | cut -d "\"" -f 4`
+echo $PROD
+```
+
+then use cf-ssh on staging to copy the production database
+
+```
+cf target -s staging
+export PROD= <paste from above>
+pg_dump $PROD > ./prod.sql
+psql $DATABASE_URL < prod.sql
+```
+
