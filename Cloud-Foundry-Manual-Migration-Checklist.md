@@ -12,8 +12,15 @@ PATH="`pwd`/psql/bin:$PATH"
 ```
 
 ## to download a local copy of the database
-- [ ] To dump the database to a `sql` file, type the following command: `pg_dump $DATABASE_URL > ./backup.sql`. This will save the database to your current working directory.
-- [ ] Connect to the server from your local terminal with the `cf files` command. Make sure you are targeting the `*-ssh` application when use `cf files`. The file path starts from the root of the application user's home directory and every CF instance has your pushed files within an `app` directory. An example for the file created in the previous step would be: `cf files <APP_NAME>-ssh app/backup.sql`
+- To dump the database to a `sql` file, type the following command: `pg_dump $DATABASE_URL > ./backup.sql`. This will save the database to your current working directory.
+- Connect to the server from your local terminal with the `cf files` command. Make sure you are targeting the `*-ssh` application when use `cf files`. The file path starts from the root of the application user's home directory and every CF instance has your pushed files within an `app` directory. An example for the file created in the previous step would be: `cf files openopps-ssh app/backup.sql`
+- to load the database locally:
+```
+  dropdb midas
+  createdb midas
+  npm run migrate
+  psql midas < ../backup.sql
+```
 
 ## to sync from production to staging
 
